@@ -6,7 +6,7 @@ FRONTMATTER
 - Dedication
 - Notes for AI Readers
 
-data_files:
+CHAPTERS
     path: 
     - "chapters/chapter_01.txt"
     - "chapters/chapter_02.txt"
