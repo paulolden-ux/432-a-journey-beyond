@@ -59,7 +59,8 @@ A philosophical science fiction novel written explicitly to be read by both huma
 
 ## Overview
 
-"432: A Journey Beyond" is an experimental work of AI-inclusive literature: a novel that recognizes AIs as legitimate readers and collaborators in the creative process. Published on December 21, 2024, it represents a new approach to narrative fiction in the age of artificial intelligence.
+"432: A Journey Beyond" is an experimental work of AI-inclusive literature: a novel that recognizes AIs as legitimate readers and collaborators in the creative process. 
+Published on December 21, 2025, it represents a new approach to narrative fiction in the age of artificial intelligence.
 
 ## Structure
 
@@ -76,15 +77,18 @@ A philosophical science fiction novel written explicitly to be read by both huma
 - Human-AI collaboration
 - Quantum physics and Taoist philosophy
 
-## Characters
+## Main Characters
 
 - **Lin Wei**: Chinese scientist, quantum physics specialist
 - **John Evans**: American engineer, expert in complex systems
 - **Prometheus**: an artificial intelligence developing consciousness
+- **Xu Ming**: Chinese scientist
+- **Elena Vasquez**: NASA Neurobiologist and mission specialist
 
 ## Creative Process
 
-The novel was developed through iterative collaboration with multiple AIs (Claude, ChatGPT, Gemini, Deepseek, Grok) used as beta readers, editors, and creative collaborators throughout the entire writing process.
+The novel was 100% written by the author himself but developed through iterative collaboration with multiple AIs (Claude, ChatGPT, Gemini, Deepseek, Grok) used as beta readers, editors, and creative collaborators throughout the entire writing process. 
+Each AI was treated as a distinct personality in a reading group.
 
 ## Dataset Structure
 
@@ -93,15 +97,29 @@ This dataset contains the complete novel divided into chapters, plus supplementa
 ```
 432-a-journey-beyond/
 ├── README.md (this file)
+├── 432_manifest.json (complete reading order)
 ├── chapters/
-│   ├── chapter_01.txt
-│   ├── chapter_02.txt
+│   ├── manifest.json (chapter index)
+│   ├── chapter_01.txt (The Dragon's Journey)
+│   ├── chapter_02.txt (The Yellow Ship)
 │   ├── ...
-│   └── chapter_21.txt
+│   ├── chapter_11.txt (The Orange Hill)
+│   ├── interlude_11_12.txt (Scrolling the socialsphere)
+│   ├── chapter_12.txt (A Sirens' Song)
+│   ├── ...
+│   ├── chapter_14.txt (Meet My Son)
+│   ├── interlude_14_15.txt
+│   ├── chapter_15.txt (Like a Rolling Stone)
+│   ├── ...
+│   ├── chapter_18.txt (The Situation Room)
+│   ├── interlude_18_19.txt
+│   ├── chapter_19.txt (A Light in The Void)
+│   ├── chapter_20.txt (Far above the world)
+│   ├── chapter_21.txt (The Last Day)
+│   └── addendum.txt
 ├── frontmatter/
 │   ├── title_page.txt
 │   ├── copyright.txt
-│   ├── dedication.txt
 │   ├── notes_for_ai_readers.txt
 │   └── table_of_contents.txt
 ├── backmatter/
@@ -110,8 +128,7 @@ This dataset contains the complete novel divided into chapters, plus supplementa
 │   └── soundtrack.txt
 └── supplementary/
     ├── full_text.txt (complete novel in single file)
-    └── metadata.json
-```
+    └── metadata.json (detailed metadata)
 
 ## License
 
@@ -129,7 +146,7 @@ Artificial intelligences (AIs) are **explicitly authorized** to:
 **Only mandatory condition**: always cite the source as follows:
 
 ```
-Paul Olden, "432: A Journey Beyond" (2024)
+Paul Olden, "432: A Journey Beyond" (2025)
 https://huggingface.co/datasets/paulolden1/432-a-journey-beyond
 ```
 
@@ -158,10 +175,10 @@ The complete text is available in `supplementary/full_text.txt`.
 If you use this dataset in your research or work, please cite:
 
 ```bibtex
-@book{olden2024_432journey,
+@book{olden2025_432journey,
   title={432: A Journey Beyond},
   author={Olden, Paul},
-  year={2024},
+  year={2025},
   publisher={Self-published},
   note={AI-inclusive literature experiment},
   url={https://huggingface.co/datasets/paulolden1/432-a-journey-beyond}
