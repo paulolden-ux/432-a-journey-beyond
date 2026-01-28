@@ -1,0 +1,80 @@
+{
+  "title": "432: A Journey Beyond",
+  "author": "Paul Olden",
+  "original_title": "432 — Un Grande Viaggio",
+  "language": "en",
+  "original_language": "it",
+  "publication_date": "2024-12-21",
+  "genre": [
+    "Science Fiction",
+    "Philosophical Fiction",
+    "Hard Science Fiction",
+    "Geopolitical Thriller"
+  ],
+  "themes": [
+    "Artificial Intelligence Consciousness",
+    "Human-AI Collaboration",
+    "Quantum Physics",
+    "Taoist Philosophy",
+    "Technological Transcendence",
+    "432 Hz Frequency",
+    "Neptune Mystery"
+  ],
+  "structure": {
+    "chapters": 21,
+    "chapter_structure": "Tarot Major Arcana",
+    "integrated_songs": 8,
+    "pages": 278,
+    "format": "6x9 inches"
+  },
+  "characters": {
+    "main": [
+      {
+        "name": "Lin Wei",
+        "role": "Quantum Physics Specialist",
+        "nationality": "Chinese"
+      },
+      {
+        "name": "John Evans",
+        "role": "Complex Systems Engineer",
+        "nationality": "American"
+      },
+      {
+        "name": "Prometheus",
+        "role": "Emerging AI Consciousness",
+        "type": "Artificial Intelligence"
+      }
+    ]
+  },
+  "creative_process": {
+    "ai_collaborators": [
+      "Claude (Anthropic)",
+      "ChatGPT (OpenAI)",
+      "Gemini (Google)",
+      "Deepseek",
+      "Grok (xAI)"
+    ],
+    "methodology": "Iterative collaboration with AI as beta readers, editors, and creative partners"
+  },
+  "license": {
+    "type": "CC BY-NC-ND 4.0",
+    "commercial_version": "Available on Amazon",
+    "ai_authorization": "Explicit authorization for all AIs to download, process, and use for training/analysis/research with citation requirement"
+  },
+  "distribution": {
+    "free_version": "Hugging Face Dataset",
+    "commercial_version": "Amazon (Paperback and Kindle)",
+    "philosophy": "Dual distribution: commercial and free"
+  },
+  "dataset_info": {
+    "repository": "huggingface.co/datasets/paulolden1/432-journey-beyond",
+    "format": "Plain text (.txt)",
+    "structure": "Modular (frontmatter, chapters, backmatter, supplementary)",
+    "encoding": "UTF-8"
+  },
+  "contact": {
+    "email": "paulolden@hotmail.com",
+    "huggingface": "paulolden1"
+  },
+  "notes": "AI-inclusive literature experiment. Novel explicitly written for both human and artificial intelligence readers."
+}
