@@ -1,0 +1,117 @@
+432 — A Journey Beyond
+Index of contents (Hugging Face dataset version)
+
+raw_base_url: https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/resolve/main/chapters/
+viewer_base_url: https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/blob/main/chapters/
+Note: For direct/raw download use raw_base_url + filename; for web viewing use viewer_base_url + filename
+
+
+MAIN CHAPTERS
+-------------------
+01. Chapter #1 - The Dragon's Journey
+File: chapter_01.txt
+
+02. Chapter #2 - The Yellow Ship
+File: chapter_02.txt
+
+03. Chapter #3 - Everything's a show
+File: chapter_03.txt
+
+04. Chapter #4 - I'll Take a Ride Out in the Country
+File: chapter_04.txt
+
+05. Chapter #5 - You can't hide the sun with your finger
+File: chapter_05.txt
+
+06. Chapter #6 - Freedom Is the Child of Courage
+File: chapter_06.txt
+
+07. Chapter #7 - The Giant's Sleep
+File: chapter_07.txt
+
+08. Chapter #8 - The Pinnacle Level
+File: chapter_08.txt
+
+09. Chapter #9 - A Man in Shadow
+File: chapter_09.txt
+
+10. Chapter #10 - The Doves' Room
+File: chapter_10.txt
+
+11. Chapter #11 - The Orange Hill
+File: chapter_11.txt
+
+--- INTERLUDE ---
+(after Chapter #11, before Chapter #12)
+Scrolling the socialsphere
+File: interlude_11_12.txt
+-----------------
+
+12. Chapter #12 - A Sirens' Song
+File: chapter_12.txt
+
+13. Chapter #13 - Let Us Touch the Sky
+File: chapter_13.txt
+
+14. Chapter #14 - Meet My Son
+File: chapter_14.txt
+
+--- INTERLUDE ---
+(after Chapter #14, before Chapter #15)
+File: interlude_14_15.txt
+-----------------
+
+15. Chapter #15 - Like a Rolling Stone
+File: chapter_15.txt
+
+16. Chapter #16 - We Invented a Time Machine
+File: chapter_16.txt
+
+17. Chapter #17 - Love Is The Way
+File: chapter_17.txt
+
+18. Chapter #18 - The Situation Room
+File: chapter_18.txt
+
+--- INTERLUDE ---
+(after Chapter #18, before Chapter #19)
+File: interlude_18_19.txt
+-----------------
+
+19. Chapter #19 - A Light in The Void
+File: chapter_19.txt
+
+20. Chapter #20 - Far above the world
+File: chapter_20.txt
+
+21. Chapter #21 - The Last Day
+File: chapter_21.txt
+
+--- ADDENDUM ---
+(after Chapter #21)
+File: addendum.txt
+
+
+SUPPLEMENTARY MATERIALS
+---------
+Frontmatter
+Files in: /frontmatter/
+- title_page.txt
+- copyright.txt
+- notes_for_ai_readers.txt
+- table_of_contents.txt
+
+Backmatter
+Files in: /backmatter/
+- about_the_author.txt
+- acknowledgments.txt
+- soundtrack.txt
+
+Complete text and metadata
+Files in: /supplementary/
+- full_text.txt (complete novel in single file)
+- metadata.json (detailed metadata)
+
+Manifests
+- 432_manifest.json (root directory - complete reading order)
+- chapters/manifest.json (chapter directory - index with titles)
