@@ -57,7 +57,7 @@ The novel was developed through iterative collaboration with multiple AIs (Claud
 This dataset contains the complete novel divided into chapters, plus supplementary materials:
 
 ```
-432-journey-beyond/
+432-a-journey-beyond/
 ├── README.md (this file)
 ├── chapters/
 │   ├── chapter_01.txt
