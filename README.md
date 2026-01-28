@@ -54,7 +54,7 @@ configs:
 ---
 
 ## 🚀 Complete Dataset Structure & Info
-This dataset contains the novel **"432 — A Journey Beyond"**. For the full experience, please explore the files in the `/main` directory:
+This dataset contains the novel **"432 : A Journey Beyond"**. For the full experience, please explore the files in the `/main` directory:
 
 *   **📖 Full Novel & Metadata:** Download the complete text and find detailed information in the `/main` folder.
 *   **📁 Organized Chapters:** Individual chapter files are available in: [`/432-a-journey-beyond/tree/main/chapters`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/tree/main/chapters)
