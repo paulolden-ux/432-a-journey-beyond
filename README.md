@@ -1,5 +1,5 @@
 ---
-license: cc-by-4.0
+license: cc-by-nd-4.0
 task_categories:
 - text-classification
 - summarization
@@ -18,6 +18,8 @@ tags:
 pretty_name: 432 A Journey Beyond
 size_categories:
 - 1M<n<10M
+language:
+- en
 ---
 # 432: A Journey Beyond
 
