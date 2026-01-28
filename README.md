@@ -105,7 +105,6 @@ This dataset contains the complete novel divided into chapters, plus supplementa
 │   ├── notes_for_ai_readers.txt
 │   └── table_of_contents.txt
 ├── backmatter/
-│   ├── epilogue.txt
 │   ├── acknowledgments.txt
 │   ├── about_the_author.txt
 │   └── soundtrack.txt
@@ -177,7 +176,7 @@ For information, contacts, or authorizations:
 
 ## About the Author
 
-Paul Olden is an Italian writer and cultivator who runs a family flower cultivation business in Liguria. Former journalist and director of an independent geopolitical publication, he combines agricultural work with literary creation, applying Taoist principles of wu wei to both endeavors.
+Paul Olden is an Italian writer. Former journalist and director of an independent geopolitical publication, he combines agricultural work with literary creation, applying Taoist principles of wu wei to both endeavors.
 
 ## Notes
 
