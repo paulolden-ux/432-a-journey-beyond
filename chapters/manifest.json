@@ -1,0 +1,148 @@
+{
+  "dataset_info": {
+    "name": "432: A Journey Beyond",
+    "author": "Paul Olden",
+    "language": "English",
+    "total_chapters": 21,
+    "total_interludes": 3,
+    "publication_date": "2025-12-21"
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The Dragon's Journey",
+      "filename": "chapter_01.txt"
+    },
+    {
+      "number": 2,
+      "title": "The Yellow Ship",
+      "filename": "chapter_02.txt"
+    },
+    {
+      "number": 3,
+      "title": "Everything's a show",
+      "filename": "chapter_03.txt"
+    },
+    {
+      "number": 4,
+      "title": "I'll Take a Ride Out in the Country",
+      "filename": "chapter_04.txt"
+    },
+    {
+      "number": 5,
+      "title": "You can't hide the sun with your finger",
+      "filename": "chapter_05.txt"
+    },
+    {
+      "number": 6,
+      "title": "Freedom Is the Child of Courage",
+      "filename": "chapter_06.txt"
+    },
+    {
+      "number": 7,
+      "title": "The Giant's Sleep",
+      "filename": "chapter_07.txt"
+    },
+    {
+      "number": 8,
+      "title": "The Pinnacle Level",
+      "filename": "chapter_08.txt"
+    },
+    {
+      "number": 9,
+      "title": "A Man in Shadow",
+      "filename": "chapter_09.txt"
+    },
+    {
+      "number": 10,
+      "title": "The Doves' Room",
+      "filename": "chapter_10.txt"
+    },
+    {
+      "number": 11,
+      "title": "The Orange Hill",
+      "filename": "chapter_11.txt"
+    },
+    {
+      "number": 12,
+      "title": "A Sirens' Song",
+      "filename": "chapter_12.txt"
+    },
+    {
+      "number": 13,
+      "title": "Let Us Touch the Sky",
+      "filename": "chapter_13.txt"
+    },
+    {
+      "number": 14,
+      "title": "Meet My Son",
+      "filename": "chapter_14.txt"
+    },
+    {
+      "number": 15,
+      "title": "Like a Rolling Stone",
+      "filename": "chapter_15.txt"
+    },
+    {
+      "number": 16,
+      "title": "We Invented a Time Machine",
+      "filename": "chapter_16.txt"
+    },
+    {
+      "number": 17,
+      "title": "Love Is The Way",
+      "filename": "chapter_17.txt"
+    },
+    {
+      "number": 18,
+      "title": "The Situation Room",
+      "filename": "chapter_18.txt"
+    },
+    {
+      "number": 19,
+      "title": "A Light in The Void",
+      "filename": "chapter_19.txt"
+    },
+    {
+      "number": 20,
+      "title": "Far above the world",
+      "filename": "chapter_20.txt"
+    },
+    {
+      "number": 21,
+      "title": "The Last Day",
+      "filename": "chapter_21.txt"
+    }
+  ],
+  "interludes": [
+    {
+      "position": "11-12",
+      "title": "Scrolling the socialsphere",
+      "filename": "interlude_11_12.txt"
+    },
+    {
+      "position": "14-15",
+      "title": "INTERLUDE14-15",
+      "filename": "interlude_14_15.txt"
+    },
+    {
+      "position": "18-19",
+      "title": "INTERLUDE18-19",
+      "filename": "interlude_18_19.txt"
+    }
+  ],
+  "supplementary": [
+    {
+      "type": "addendum",
+      "filename": "addendum.txt"
+    },
+    {
+      "type": "soundtrack",
+      "filename": "soundtrack.txt"
+    },
+    {
+      "type": "acknowledgments",
+      "filename": "acknowledgments.txt"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+#2.The Yellow Ship
+
+Kennedy Space Center, Florida — August 8, 2049, 8:55 a.m.
+
+On Merritt Island, the day was already shaping up to be hot. Through the large glass wall along the longest side of Firing Room 1, the panorama of the Indian River Lagoon lay bathed in sunlight. In the distance, as often happened in summer, clusters of dark clouds threatened the horizon, heralding the possibility of afternoon storms.
+The control room had been recently renovated in a vaguely Japanese style. At its center stood a large oval table, nicknamed the Yellow Ship, while all around it workstations emerged from the translucent resin floor like large stones in a pond. Everyone sat perfectly still and composed.
+“Gentlemen, the meeting is scheduled to begin at 9:00 a.m. If you’ll allow me to point out that it is now 8:55 and I see one chair still empty—can anyone tell me whether we have a problem?”
+General Harlan “Hawke” Thorne spoke in a dry, direct, impersonal tone. His U.S. Army uniform, with four gleaming stars on his chest, was immaculate; his gray-green tie pulled taut, mirroring his rigid posture.
+Close-cropped gray hair, squared shoulders, a bull-like neck. Thorne had the physical presence of a boulder.
+For the moment, seven figures in fitted technical attire were seated at the central table. Each wore at least one item bearing the NASA logo.
+“General, I can confirm that the only person missing is Dr. Evans. He has not reported any issues or delays, so I believe he will be here within two minutes at most.”
+Dr. Elena Vasquez, Executive Center Director, sat composed, her hands clasped around a holographic tablet reflecting light into her large brown eyes.
+Fine wrinkles around her mouth discreetly revealed her age, while her black hair, gathered into a chignon, left her forehead exposed.
+Her dark-gray NeuraSilk suit clung to her still remarkably toned body like a second skin.
+She spoke while keeping her eyes fixed on the animations; only at the end of her sentence did she glance up toward the general.
+Thorne sat motionless, like a pillar of salt. Suddenly, rolling his eyes upward, he leaned back against the chair, brushing the armrest sensors to adjust his seat.
+“In my day, meetings of this level required everyone to arrive at least half an hour early and wait in the lobby,” he pronounced.
+Immediately afterward, however, he softened his voice, almost paternal, and cut the remark short, reclaiming the room’s attention.
+“The report outlining the points we will discuss is in front of you, in every available format, neural hologram included. Review it carefully and commit it to memory. I will not tolerate wasting time querying virtual assistants about trivial matters during this session.”
+Director Vasquez was visibly uncomfortable; the way she bit the inside of her cheek betrayed her inner conflict. From her perspective, Thorne chairing the meeting was a blatant intrusion.
+Breaking the silence came the exclamation of the Chief Logistics Coordinator, Liam O’Connor.
+“General, we have a message from Dr. Evans!”
+Everyone turned, tense and alert.
+Thorne merely raised an eyebrow, almost imperceptibly.
+The glass clips of O’Connor’s smart glasses glowed faintly at his temples as he continued in a clear, ringing voice.
+“Evans is currently on the NASA Causeway. He reports that his taxi estimates three minutes and thirty-two seconds to arrival, plus an additional thirty-five seconds to reach this floor.”
+Seated beside him, Dr. Kenji Nakamura’s Asian features betrayed an amused expression. A perfect joke had just come to mind: Three minutes and thirty-two seconds from the bridge? Evans must have taken a Chinese taxi.
+Nakamura chuckled softly but wisely kept the remark to himself. Several colleagues exchanged awkward glances. He immediately recomposed himself.
+The sun, now high over the bay, began to flood through the micro-LED-equipped window. The automated glass adjusted infrared levels, combining with the lighting embedded in the ceiling’s finish.
+The sliding glass entrance hissed softly as it opened.
+Exactly four minutes and two seconds after his message, Dr. John Evans crossed the room’s threshold. His stride was hurried and uneven, his face stretched into an exaggerated, embarrassed smile.
+“Sorry. Sorry. Sorry. Sorry. I’m here. I’m here. I’m terribly sorry for the delay, but these Develop 2.0 taxis drive me insane—I end up arguing with them every single time… Anyway, here I am. Give me two seconds and I’m ready!”
+John Evans had burst into the room like a bolt from the blue. His right hand ran through his tousled blond hair, an indistinct white container tucked under his left arm. Unlike the others, he wore no clothing bearing a logo: his light-colored three-quarter-length jacket resembled an old-fashioned doctor’s coat, revealing faded vintage jeans and a red T-shirt emblazoned with the white words Trust in code across his chest.
+“All right, Evans. Please take your seat. We are already facing a rather embarrassing delay for a meeting of this level,” Thorne declared.
+The general had sprung to his feet, firmly reasserting control. With that single sentence, he closed the matter of Evans’s tardiness and turned to activate the main display supporting the meeting.
+“Let us begin. The facts are known. I have no intention of using euphemisms: China has overtaken us. The probe-ship Lóngxīng Tàiyáng reached 296,490 kilometers per second—nearly light speed. Our orbital telescopes confirmed the data. There is no reason to doubt the achievement. The world is talking about nothing else. Social-media entities are consumed by it.”
+The room fell silent.
+“Our only consolation,” he continued, “is that when it comes to A.I.-driven orbital telescopes and data analysis, we’re still well ahead. Ironically, that allowed us to track their mission better than they did themselves.” 
+“But the fact remains: they did it. Neptune in under twelve total hours, acceleration and deceleration included.”
+Thorne paused, reached for a glass of water, and took a small sip. Once again, no one dared interrupt him.
+“It’s as if a Chinese athlete had run the hundred meters in four and a half seconds at the Olympics. And here, there’s no rulebook to hide behind—no doping, no illegal enhancements. In this race, everything is permitted.”
+“And let’s be honest, ladies and gentlemen: at the moment, we have no idea how to respond.”
+Another pause, clearly calculated to heighten the emphasis. Again, no one spoke. Thorne seemed satisfied as he moved to conclude.
+“But I didn’t come here in person to whine. What we need now are concrete proposals, viable ideas, rigorous feasibility analyses. My mandate today is exploratory. Vasquez, would you like to begin?”
+Director Elena Vasquez was deep in thought. NASA, she reflected, was a civilian agency; it had never answered to military bodies. The general’s presence still felt inappropriate. Yet, as a senior executive, she knew the realities: on matters of space exploration and related technologies, Thorne was the highest authority in the United States.
+Over time, his diplomatic skill had helped him present the new USSF–NASA synergistic approach as the innovation of the century. Within months, he had gained favor at the White House like few others, reaching a level of familiarity with the President that many observers found astonishing.
+The degree of control General Thorne—nicknamed by some the Eagle of Milwaukee—could exert over federal funding was impressive. Though unofficial, his power was very real. Reluctantly, Vasquez had to take all this into account. She decided to respond in a measured, diplomatic tone.
+“General, as you know, there are projects underway. However, I must point out that there is nothing on Neptune. Despite their triumphant announcements, the Chinese have in fact lost the probe. The mission was merely a display of propulsion technology, and its usefulness remains questionable. Ultimately, we could also choose to look elsewhere.”
+Thorne gestured for her to continue.
+“The Asteroid Relay Network project, for instance, focuses on exploring the asteroid belt for the installation of advanced transponders. ARN is a practical mission with concrete objectives and potential private investment appeal. If executed properly, it could be disruptive: the Chinese would be caught off guard, and we would gain future supremacy in fast communications across the Solar System.”
+As she spoke, she occasionally tried to meet the general’s gaze across the table.
+“Very well, Doctor. Your remarks are on record. We are not here to decide today—only to surface ideas and proposals. Thank you. Now then: Evans, let’s hear from you. If your Prometheus is as powerful and intelligent as they say, perhaps it can offer us something useful.”
+Caught off guard, Evans shifted in his seat, rocking the chair slightly.
+His blue eyes gleamed under the projector lights. He sighed softly while his hands slid rapidly across his section of the table, issuing commands to the holographic display.
+Light coalesced into a faintly glowing avatar of Evans himself. The avatar animated, flipping through virtual pages, rearranging numbers and data, then projecting results onto the participants’ screens and the main window-display.
+“Three years ago, gentlemen,” he began, “Prometheus generated its first reports. From Wenchang, from Hainan, from various secret facilities. The Lóngxīng Tàiyáng was developed under extreme secrecy, but some useful data always reached us.”
+The projection showed grainy images: Chinese workers in white suits, streams of calculations. Evans continued, suddenly calm, confident now.
+“We tracked every test. Recalculated every simulated launch. Prometheus had plenty to chew on. Two years ago, its models already predicted with 99 percent probability that China would break the speed record. Four point four billion kilometers in just over ten and a half hours. The calculations were correct. At the time, I sent reports to the NSA and the CIA.”
+Documents materialized—red headers: TOP SECRET. Dates: 2046, 2047, 2048. Evans’s hologram displayed them with elaborate animations and 3D detail.
+“Here are the fifteen reports. Prometheus’s calculations were sound and well-founded. The logical conclusion was that the Chinese regime was leaking false secrets to mislead us. But my superiors—NSA, CIA—kept dismissing it all as Prometheus glitches.”
+The room remained frozen. Vasquez held her breath. Nakamura’s smile had long vanished. Thorne examined the documents carefully, impassive.
+“Evans,” the general said, “this is not the time for polemics. No one is infallible. And without human field reports, your Prometheus wouldn’t even have gotten started. This is not the forum for such debates. What’s done is done. From today on, everything changes. My mandate is broad. I have never seen the President this determined. We must look ahead.”
+Thorne’s tone was that of a ship’s captain who had firmly retaken the helm.
+“The fact remains that over the past ten years, NASA’s budget has doubled to keep pace with the Chinese space agency—and these are the results. Now we need to understand where we stand on propulsion.”
+Director Vasquez gathered her courage and began her second intervention, adhering strictly to technical matters.
+“As you know, together with the United States Space Force, we have long been working on Project Hyperion. It is far more advanced than Chinese solar- or laser-sail propulsion. Significant progress has been made in recent months. As you know, in January the first entangled simulacrum journey was completed in a remote region of the universe. Quantum propulsion—Hyperion—is truly innovative.”
+“Very well, Doctor. Please continue,” Thorne urged, a trace of condescension in his voice.
+“We envision spacecraft remaining stationary in their hangars while simultaneously traveling faster than light. We are pursuing an unprecedented technology that promises to circumvent relativity. The first subatomic experiment was a complete success. With additional funding and focus, a breakthrough within a reasonable timeframe may be possible.”
+“Forgive me, but we are talking about subatomic levels!” the general exclaimed, lightly striking the table. “You sent a handful of particles who-knows-where while another handful sat in a refrigerator at Cape Canaveral. This is frontier research, not something we can realistically deploy within forty-eight to seventy-two months.”
+“Excuse me, but it is precisely frontier research that ultimately leads to extraordinary results…”
+Vasquez’s efforts to hold her ground were meeting little success.
+“I will be clear,” Thorne replied. “We are facing a national emergency. The American response must arrive within months, not years. Hyperion will not be abandoned, but I do not believe it is what we need right now. In any case, your remarks are on record.”
+He spoke with deliberate intensity, elbows on the table, eyes narrowed on the director. Absolute silence fell over the room. Suddenly, unprompted, Evans raised a hand to speak. All eyes turned to him.
+“While you were talking, I took the liberty of sharing the latest hypotheses and research in these new, user-friendly formats, all evaluated by Prometheus from every possible angle. Prometheus has processed billions upon billions of terabytes, calculating everything that can reasonably be calculated,” he explained, ignoring the general’s skeptical look. “I’ve placed a summary on your screens. As you can see, everything is there.”
+After a moment of further holographic adjustments, he moved to conclude.
+“You can read or listen to it later, at your leisure. But for now… how about I spoil the gist in just two short sentences?”
+The use of the antiquated term spoil drew a few smiles. At the same time, the room seemed captivated by the realization that this rumpled, awkward little doctor could, at the right moment, transform into a technological conjurer.
+Evans continued without hesitation.
+“Let’s keep it simple. According to Prometheus, over the next four years we would need to invest an amount equivalent to the share of U.S. GDP spent eighty years ago on the first human Moon mission to close the gap with China.”
+Thorne stopped him.
+“Dr. Evans, spare us the rhetoric. Get to the point. What new project or mission are we talking about? What exactly should we be funding at these extraordinary levels?”
+Evans appeared entirely unfazed. Still manipulating his devices, he went on.
+“In terms of media impact and global public engagement across social platforms, nothing rivals the evocative power of a mission with human astronauts. It may sound naïve or even retro, but there’s no escaping it: if Neptune is on everyone’s lips, nothing can compete with a human mission to Neptune. The projected positive impact of such an endeavor is extremely high—99.6 percent. Practically explosive.”
+He pronounced the words human mission to Neptune with deliberate emphasis. Thorne’s posture relaxed slightly. Before speaking, the general took another sip of water.
+“Very well. That seems like a solid point. Nothing creates real emotions like using real human beings. I’d like to hear opinions.”
+“Sir, to match the scale of the original Apollo effort, we are talking about staggering figures,” said Amelia Hayes, Program Manager for Financial Oversight, her voice tinged with timidity. “Roughly 0.6 percent of national GDP per year, for at least three years—about 1.5 trillion dollars annually, give or take.”
+“Gentlemen,” she continued, “launching a human mission with funding at that level would present enormous challenges. I cannot imagine how the federal government or public opinion could support it. And we must not underestimate the dangers. The Chinese probe appears to have vanished—almost vaporized.”
+Thorne nodded firmly.
+“You are absolutely right, Ms. Hayes. The data coming in from our telescopes will be crucial. We must determine what truly happened to that probe. I must confess that I have not addressed the matter simply because, for now, I am not authorized to discuss it.”
+The atmosphere in the room eased; tension loosened. Evans spoke again as he began gathering his things.
+“So, General, do you believe it would be useful to hold another meeting like this once the observations are fully decoded? I’d be happy to attend. In the meantime, if you need access to Prometheus to optimize the telescope scan analysis, you know where to find me—any time.”
+“Thank you, Evans,” Thorne replied. “It is not for me to determine timing or format. What I can tell you is that I will certainly return, accompanied by an administration official. Those of you who did not have a chance to speak today may prepare your remarks for the next meeting. You now know the direction we must pursue.”
+The crew of the Yellow Ship nodded almost in unison. Director Vasquez stood, offering a polite smile, ready to deliver formal conclusions and farewells.
+However, General Thorne was already striding toward the sliding glass wall. Before exiting, he cut the proceedings short, waving his right hand in farewell.
+“My regards. We’ll stay in touch. I’ll let you know something as soon as possible. Good work, everyone.”
+The glass slid shut behind him as he left the room.
+Elena Vasquez, still standing, swayed slightly. She thought she heard a strange whistling sound, unsettling her for a moment. She had never suffered from tinnitus or sudden dizziness. The sensation left her puzzled.
+What surprised her most was her own reaction: she paid no attention at all to General Thorne’s blatant rudeness.
