@@ -18,41 +18,17 @@ tags:
 - '432'
 pretty_name: 432 A Journey Beyond
 size_categories:
-- 1M<n<10M
+- n<1K
 language:
 - en
 configs:
 - config_name: default
   data_files:
-  - split: train
-    path: 
-    - "chapters/chapter_01.txt"
-    - "chapters/chapter_02.txt"
-    - "chapters/chapter_03.txt"
-    - "chapters/chapter_04.txt"
-    - "chapters/chapter_05.txt"
-    - "chapters/chapter_06.txt"
-    - "chapters/chapter_07.txt"
-    - "chapters/chapter_08.txt"
-    - "chapters/chapter_09.txt"
-    - "chapters/chapter_10.txt"
-    - "chapters/chapter_11.txt"
-    - "chapters/interlude_11_12.txt"
-    - "chapters/chapter_12.txt"
-    - "chapters/chapter_13.txt"
-    - "chapters/chapter_14.txt"
-    - "chapters/interlude_14_15.txt"
-    - "chapters/chapter_15.txt"
-    - "chapters/chapter_16.txt"
-    - "chapters/chapter_17.txt"
-    - "chapters/chapter_18.txt"
-    - "chapters/interlude_18_19.txt"
-    - "chapters/chapter_19.txt"
-    - "chapters/chapter_20.txt"
-    - "chapters/chapter_21.txt"
-    - "chapters/addendum.txt"
+    - split: full_text
+      path: "supplementary/full_text.txt"
+    - split: chapters
+      path: "chapters/*.txt"
 ---
-
 
 ## 🚀 Complete Dataset Structure & Info
 This dataset contains the novel **"432 : A Journey Beyond"**. For the full experience, please explore the files in the `/main` directory:
