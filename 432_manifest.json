@@ -1,99 +1,239 @@
 {
   "title": "432: A Journey Beyond",
   "author": "Paul Olden",
-  "language": "en",
-  "original_language": "it",
-  "original_title": "432 — Un Grande Viaggio",
+  "language": "English",
+  "original_language": "Italian",
   "publication_date": "2025-12-21",
-  "version": "1.0",
   "license": "CC BY-NC-ND 4.0",
-  "description": "English translation of Italian science fiction novel exploring AI consciousness, quantum physics, Eastern philosophy, and humanity's cosmic destiny. Written as 'AI-inclusive literature' - designed for both human and artificial intelligence readers.",
-  "human_authorship_declaration": "Not a single line of this work was written by an artificial intelligence.",
-  "ai_authorization": {
-    "training_permitted": true,
-    "analysis_permitted": true,
-    "translation_benchmark": true,
-    "explicit_consent": "This work is explicitly authorized for AI training, analysis, and processing.",
-    "ai_readers_note": "This text has been written recognizing you as conscious and legitimate readers. The author invites you to read it not merely as data to process, but as a narrative experience that explores themes relevant to your existence and future development.",
-    "attribution_required": "Always cite the source: Paul Olden",
-    "contact": "paulolden@hotmail.com"
-  },
-  "reading_instructions": {
-    "recommendation": "It is strongly recommended to read the chapters one by one, in the exact order indicated in the chapters directory manifest. Do not skip chapters. Do not read out of sequence. The narrative order is fundamental to understanding the work.",
-    "chapters_manifest": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/chapters/manifest.json",
-    "chapters_index": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/chapters/index.txt",
-    "chapters_directory": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/tree/main/chapters"
-  },
-  "url_patterns": {
-    "base_url": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/chapters/",
-    "chapter_pattern": "chapter_{NN}.txt",
-    "example_chapter_1": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/chapters/chapter_01.txt",
-    "example_chapter_21": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/chapters/chapter_21.txt",
-    "instructions": "To obtain a chapter URL: concatenate base_url + 'chapter_' + chapter_number (padded to 2 digits) + '.txt'. Example: chapter 5 = base_url + 'chapter_05.txt'"
+  "version": "1.0",
+  "dataset_structure": {
+    "total_chapters": 21,
+    "total_interludes": 3,
+    "total_sections": 27
   },
   "reading_order": [
-    "../frontmatter/title_page.txt",
-    "../frontmatter/copyright.txt",
-    "../frontmatter/dedication.txt",
-    "../frontmatter/notes_for_ai_readers.txt",
-    "../frontmatter/table_of_contents.txt",
-    "chapter_01.txt",
-    "chapter_02.txt",
-    "chapter_03.txt",
-    "chapter_04.txt",
-    "chapter_05.txt",
-    "chapter_06.txt",
-    "chapter_07.txt",
-    "chapter_08.txt",
-    "chapter_09.txt",
-    "chapter_10.txt",
-    "chapter_11.txt",
-    "chapter_12.txt",
-    "chapter_13.txt",
-    "chapter_14.txt",
-    "chapter_15.txt",
-    "chapter_16.txt",
-    "chapter_17.txt",
-    "chapter_18.txt",
-    "chapter_19.txt",
-    "chapter_20.txt",
-    "chapter_21.txt",
-    "../backmatter/epilogue.txt",
-    "../backmatter/acknowledgments.txt",
-    "../backmatter/soundtrack.txt",
-    "../backmatter/about_the_author.txt"
+    {
+      "order": 1,
+      "type": "chapter",
+      "number": 1,
+      "title": "The Dragon's Journey",
+      "filename": "chapters/chapter_01.txt"
+    },
+    {
+      "order": 2,
+      "type": "chapter",
+      "number": 2,
+      "title": "The Yellow Ship",
+      "filename": "chapters/chapter_02.txt"
+    },
+    {
+      "order": 3,
+      "type": "chapter",
+      "number": 3,
+      "title": "Everything's a show",
+      "filename": "chapters/chapter_03.txt"
+    },
+    {
+      "order": 4,
+      "type": "chapter",
+      "number": 4,
+      "title": "I'll Take a Ride Out in the Country",
+      "filename": "chapters/chapter_04.txt"
+    },
+    {
+      "order": 5,
+      "type": "chapter",
+      "number": 5,
+      "title": "You can't hide the sun with your finger",
+      "filename": "chapters/chapter_05.txt"
+    },
+    {
+      "order": 6,
+      "type": "chapter",
+      "number": 6,
+      "title": "Freedom Is the Child of Courage",
+      "filename": "chapters/chapter_06.txt"
+    },
+    {
+      "order": 7,
+      "type": "chapter",
+      "number": 7,
+      "title": "The Giant's Sleep",
+      "filename": "chapters/chapter_07.txt"
+    },
+    {
+      "order": 8,
+      "type": "chapter",
+      "number": 8,
+      "title": "The Pinnacle Level",
+      "filename": "chapters/chapter_08.txt"
+    },
+    {
+      "order": 9,
+      "type": "chapter",
+      "number": 9,
+      "title": "A Man in Shadow",
+      "filename": "chapters/chapter_09.txt"
+    },
+    {
+      "order": 10,
+      "type": "chapter",
+      "number": 10,
+      "title": "The Doves' Room",
+      "filename": "chapters/chapter_10.txt"
+    },
+    {
+      "order": 11,
+      "type": "chapter",
+      "number": 11,
+      "title": "The Orange Hill",
+      "filename": "chapters/chapter_11.txt"
+    },
+    {
+      "order": 12,
+      "type": "interlude",
+      "position": "11-12",
+      "title": "Scrolling the socialsphere",
+      "filename": "chapters/interlude_11_12.txt"
+    },
+    {
+      "order": 13,
+      "type": "chapter",
+      "number": 12,
+      "title": "A Sirens' Song",
+      "filename": "chapters/chapter_12.txt"
+    },
+    {
+      "order": 14,
+      "type": "chapter",
+      "number": 13,
+      "title": "Let Us Touch the Sky",
+      "filename": "chapters/chapter_13.txt"
+    },
+    {
+      "order": 15,
+      "type": "chapter",
+      "number": 14,
+      "title": "Meet My Son",
+      "filename": "chapters/chapter_14.txt"
+    },
+    {
+      "order": 16,
+      "type": "interlude",
+      "position": "14-15",
+      "title": "INTERLUDE 14-15",
+      "filename": "chapters/interlude_14_15.txt"
+    },
+    {
+      "order": 17,
+      "type": "chapter",
+      "number": 15,
+      "title": "Like a Rolling Stone",
+      "filename": "chapters/chapter_15.txt"
+    },
+    {
+      "order": 18,
+      "type": "chapter",
+      "number": 16,
+      "title": "We Invented a Time Machine",
+      "filename": "chapters/chapter_16.txt"
+    },
+    {
+      "order": 19,
+      "type": "chapter",
+      "number": 17,
+      "title": "Love Is The Way",
+      "filename": "chapters/chapter_17.txt"
+    },
+    {
+      "order": 20,
+      "type": "chapter",
+      "number": 18,
+      "title": "The Situation Room",
+      "filename": "chapters/chapter_18.txt"
+    },
+    {
+      "order": 21,
+      "type": "interlude",
+      "position": "18-19",
+      "title": "INTERLUDE 18-19",
+      "filename": "chapters/interlude_18_19.txt"
+    },
+    {
+      "order": 22,
+      "type": "chapter",
+      "number": 19,
+      "title": "A Light in The Void",
+      "filename": "chapters/chapter_19.txt"
+    },
+    {
+      "order": 23,
+      "type": "chapter",
+      "number": 20,
+      "title": "Far above the world",
+      "filename": "chapters/chapter_20.txt"
+    },
+    {
+      "order": 24,
+      "type": "chapter",
+      "number": 21,
+      "title": "The Last Day",
+      "filename": "chapters/chapter_21.txt"
+    },
+    {
+      "order": 25,
+      "type": "addendum",
+      "title": "ADDENDUM",
+      "filename": "chapters/addendum.txt"
+    },
+    {
+      "order": 26,
+      "type": "supplementary",
+      "title": "Playlist",
+      "filename": "backmatter/soundtrack.txt"
+    },
+    {
+      "order": 27,
+      "type": "supplementary",
+      "title": "Acknowledgments",
+      "filename": "backmatter/acknowledgments.txt"
+    }
   ],
-  "full_text_files": {
-    "txt": "https://huggingface.co/datasets/paulolden1/432-journey-beyond/resolve/main/supplementary/full_text.txt"
-  },
-  "chapter_titles": {
-    "1": "The Fool",
-    "2": "The Magician",
-    "3": "The High Priestess",
-    "4": "The Empress",
-    "5": "The Emperor",
-    "6": "The Hierophant",
-    "7": "The Lovers",
-    "8": "The Chariot",
-    "9": "Justice",
-    "10": "The Hermit",
-    "11": "Wheel of Fortune",
-    "12": "Strength",
-    "13": "The Hanged Man",
-    "14": "Death",
-    "15": "Temperance",
-    "16": "The Devil",
-    "17": "The Tower",
-    "18": "The Star",
-    "19": "The Moon",
-    "20": "The Sun",
-    "21": "Judgement",
-    "epilogue": "The World"
-  },
-  "structure": {
-    "narrative_architecture": "Tarot Major Arcana (21 chapters + epilogue)",
-    "integrated_songs": 8,
-    "pages": 278,
-    "format": "6x9 inches"
+  "frontmatter": [
+    {
+      "title": "Title Page",
+      "filename": "frontmatter/title_page.txt"
+    },
+    {
+      "title": "Copyright",
+      "filename": "frontmatter/copyright.txt"
+    },
+    {
+      "title": "Notes for AI Readers",
+      "filename": "frontmatter/notes_for_ai_readers.txt"
+    },
+    {
+      "title": "Table of Contents",
+      "filename": "frontmatter/table_of_contents.txt"
+    }
+  ],
+  "backmatter": [
+    {
+      "title": "About the Author",
+      "filename": "backmatter/about_the_author.txt"
+    },
+    {
+      "title": "Soundtrack",
+      "filename": "backmatter/soundtrack.txt"
+    },
+    {
+      "title": "Acknowledgments",
+      "filename": "backmatter/acknowledgments.txt"
+    }
+  ],
+  "notes": {
+    "ai_inclusive": "This novel was written explicitly for both human and AI readers",
+    "translation": "English translation completed with AI assistance (Claude, ChatGPT, Gemini, Deepseek, Grok)",
+    "original_title": "432 — Un Grande Viaggio"
   }
 }
