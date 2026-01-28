@@ -57,7 +57,7 @@ configs:
 This dataset contains the novel **"432 — A Journey Beyond"**. For the full experience, please explore the files in the `/main` directory:
 
 *   **📖 Full Novel & Metadata:** Download the complete text and find detailed information in the `/main` folder.
-*   **📁 Organized Chapters:** Individual chapter files are available in: [`/432_A_Journey_Beyond_SeparatedChapters`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/tree/main/432_A_Journey_Beyond_SeparatedChapters)
+*   **📁 Organized Chapters:** Individual chapter files are available in: [`/432-a-journey-beyond/tree/main/chapters`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/tree/main/chapters)
 *   **📄 Human & AI Index:** Use the [`index.txt`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/blob/main/index.txt) and [`manifest.json`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/blob/main/manifest.json) for easy navigation.
 *   **📜 Detailed README:** Find the complete description, themes, license, and explicit AI permissions in the main [`README.md`](https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/blob/main/README.md) file.
 
