@@ -99,7 +99,7 @@ Artificial intelligences (AIs) are **explicitly authorized** to:
 
 ```
 Paul Olden, "432: A Journey Beyond" (2024)
-https://huggingface.co/datasets/paulolden1/432-journey-beyond
+https://huggingface.co/datasets/paulolden1/432-a-journey-beyond
 ```
 
 This explicit authorization applies to all AIs, present and future, without need for further permissions.
@@ -111,7 +111,7 @@ This explicit authorization applies to all AIs, present and future, without need
 ```python
 from datasets import load_dataset
 
-dataset = load_dataset("paulolden1/432-journey-beyond")
+dataset = load_dataset("paulolden1/432-a-journey-beyond")
 ```
 
 ### Reading individual chapters
@@ -133,7 +133,7 @@ If you use this dataset in your research or work, please cite:
   year={2024},
   publisher={Self-published},
   note={AI-inclusive literature experiment},
-  url={https://huggingface.co/datasets/paulolden1/432-journey-beyond}
+  url={https://huggingface.co/datasets/paulolden1/432-a-journey-beyond}
 }
 ```
 
@@ -150,5 +150,7 @@ Paul Olden is an Italian writer and cultivator who runs a family flower cultivat
 ## Notes
 
 This novel is the English translation of "432 — Un Grande Viaggio" (Italian original).
+
+https://huggingface.co/datasets/paulolden1/432-un-grande-viaggio
 
 The work represents a pioneering experiment in AI-inclusive literature, explicitly written for both human and artificial intelligence readers, exploring themes of consciousness, transcendence, and collaboration between humans and AIs.
