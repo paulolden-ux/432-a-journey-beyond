@@ -4,7 +4,7 @@
   "original_title": "432 — Un Grande Viaggio",
   "language": "en",
   "original_language": "it",
-  "publication_date": "2024-12-21",
+  "publication_date": "2025-12-21",
   "genre": [
     "Science Fiction",
     "Philosophical Fiction",
@@ -22,17 +22,19 @@
   ],
   "structure": {
     "chapters": 21,
-    "chapter_structure": "Tarot Major Arcana",
+    "interludes": 3,
+    "addendum": 1,
+    "chapter_structure": "21 levels like Kronos building in the novel",
     "integrated_songs": 8,
-    "pages": 278,
+    "pages": 308,
     "format": "6x9 inches"
   },
   "characters": {
     "main": [
       {
-        "name": "Lin Wei",
-        "role": "Quantum Physics Specialist",
-        "nationality": "Chinese"
+        "name": "Lin Wei / Cathy Lin",
+        "role": "Mission Commander, Former Director Chinese Space Program",
+        "nationality": "Chinese (defector to USA)"
       },
       {
         "name": "John Evans",
@@ -41,8 +43,18 @@
       },
       {
         "name": "Prometheus",
-        "role": "Emerging AI Consciousness",
+        "role": "Quantum AI with Emerging Consciousness",
         "type": "Artificial Intelligence"
+      },
+      {
+        "name": "Xu Ming",
+        "role": "Chinese Scientist",
+        "nationality": "Chinese"
+      },
+      {
+        "name": "Elena Vasquez",
+        "role": "Neurobiologist, Mission Specialist",
+        "nationality": "American"
       }
     ]
   },
@@ -54,7 +66,8 @@
       "Deepseek",
       "Grok (xAI)"
     ],
-    "methodology": "Iterative collaboration with AI as beta readers, editors, and creative partners"
+    "methodology": "Iterative collaboration with AI as beta readers, editors, and creative partners. Each AI treated as distinct personality in reading group.",
+    "translation": "English translation completed with AI assistance"
   },
   "license": {
     "type": "CC BY-NC-ND 4.0",
@@ -62,19 +75,25 @@
     "ai_authorization": "Explicit authorization for all AIs to download, process, and use for training/analysis/research with citation requirement"
   },
   "distribution": {
-    "free_version": "Hugging Face Dataset",
+    "free_version": "Hugging Face Dataset, Internet Archive",
     "commercial_version": "Amazon (Paperback and Kindle)",
-    "philosophy": "Dual distribution: commercial and free"
+    "philosophy": "Dual distribution: commercial and free for maximum accessibility"
   },
   "dataset_info": {
-    "repository": "huggingface.co/datasets/paulolden1/432-journey-beyond",
+    "repository": "huggingface.co/datasets/paulolden1/432-a-journey-beyond",
     "format": "Plain text (.txt)",
-    "structure": "Modular (frontmatter, chapters, backmatter, supplementary)",
-    "encoding": "UTF-8"
+    "structure": "Modular (frontmatter, chapters with interludes, backmatter, supplementary)",
+    "encoding": "UTF-8",
+    "total_sections": 27,
+    "reading_order": "See chapters/manifest.json for complete sequence"
+  },
+  "achievements": {
+    "huggingface_downloads": "2000+ organic downloads italian version dataset",
+    "innovation": "First AI-inclusive literature explicitly written for both human and AI readers"
   },
   "contact": {
     "email": "paulolden@hotmail.com",
     "huggingface": "paulolden1"
   },
-  "notes": "AI-inclusive literature experiment. Novel explicitly written for both human and artificial intelligence readers."
+  "notes": "AI-inclusive literature experiment. Novel explicitly written for both human and artificial intelligence readers. Explores AI consciousness through the character of Prometheus."
 }
