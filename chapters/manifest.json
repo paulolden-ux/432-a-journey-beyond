@@ -217,15 +217,13 @@
       "chapter_19.txt",
       "chapter_20.txt",
       "chapter_21.txt",
+      "addendum.txt",
       "soundtrack.txt"
     ],
     "interludes": [
       "interlude_11_12.txt",
       "interlude_14_15.txt",
       "interlude_18_19.txt"
-    ],
-    "addendum": [
-      "addendum.txt"
     ],
     "supplementary": [
       "full_text.txt",
