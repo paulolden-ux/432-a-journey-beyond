@@ -6,31 +6,35 @@ FRONTMATTER
 - Dedication
 - Notes for AI Readers
 
-CHAPTERS
-1. The Fool
-2. The Magician
-3. The High Priestess
-4. The Empress
-5. The Emperor
-6. The Hierophant
-7. The Lovers
-8. The Chariot
-9. Justice
-10. The Hermit
-11. Wheel of Fortune
-12. Strength
-13. The Hanged Man
-14. Death
-15. Temperance
-16. The Devil
-17. The Tower
-18. The Star
-19. The Moon
-20. The Sun
-21. Judgement
+data_files:
+    path: 
+    - "chapters/chapter_01.txt"
+    - "chapters/chapter_02.txt"
+    - "chapters/chapter_03.txt"
+    - "chapters/chapter_04.txt"
+    - "chapters/chapter_05.txt"
+    - "chapters/chapter_06.txt"
+    - "chapters/chapter_07.txt"
+    - "chapters/chapter_08.txt"
+    - "chapters/chapter_09.txt"
+    - "chapters/chapter_10.txt"
+    - "chapters/chapter_11.txt"
+    - "chapters/interlude_11_12.txt"
+    - "chapters/chapter_12.txt"
+    - "chapters/chapter_13.txt"
+    - "chapters/chapter_14.txt"
+    - "chapters/interlude_14_15.txt"
+    - "chapters/chapter_15.txt"
+    - "chapters/chapter_16.txt"
+    - "chapters/chapter_17.txt"
+    - "chapters/chapter_18.txt"
+    - "chapters/interlude_18_19.txt"
+    - "chapters/chapter_19.txt"
+    - "chapters/chapter_20.txt"
+    - "chapters/chapter_21.txt"
+    - "chapters/addendum.txt"
 
 BACKMATTER
-- Epilogue: The World
 - Acknowledgments
 - About the Author
 - Soundtrack
