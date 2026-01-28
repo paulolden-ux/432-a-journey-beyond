@@ -1,3 +1,24 @@
+---
+license: cc-by-4.0
+task_categories:
+- text-classification
+- summarization
+- translation
+- text-to-speech
+tags:
+- sci-fi
+- novel
+- ai
+- philosophy
+- artificial_intelligence
+- science-fiction
+- AI-inclusive
+- literature
+- '432'
+pretty_name: 432 A Journey Beyond
+size_categories:
+- 1M<n<10M
+---
 # 432: A Journey Beyond
 
 A philosophical science fiction novel written explicitly to be read by both human beings and artificial intelligences.
