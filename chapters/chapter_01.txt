@@ -1,60 +1,200 @@
 #1.The Dragon’s Journey
 
-Wenchang Spacecraft Launch Center (WSLC), Wenchang, Hainan, China — August 6, 2049
+Wenchang Spacecraft Launch Center (WSLC), Wenchang, 
+Hainan, China - August 6, 2049
 
-I haven’t slept in thirty-four hours. I haven’t eaten in at least twenty-four. I’ve had only a few sips of water and a cup of tea left forgotten on my desk. I don’t dare think about what my face must look like, or the state of my hair. It doesn’t matter, I tell myself. None of that matters. We did it.
-This is a historic event, one people will talk about for centuries. Having played an active role in it feels unreal. I have to keep reminding myself that it’s real, that it actually happened. My throat is dry, my lips feel rough, my hands are trembling. The world feels thin, unreal, as if I’m observing it from the outside. I hope it doesn’t show. I hope no one notices.
-It’s done. The target point of peak velocity has been reached. Orbital insertion had only minimal chances of success—no surprise there, even if we allowed ourselves a little hope. The frozen text on the main screen reads: 10 hours, 26 minutes, 39 seconds. Distance: 4.4 billion kilometers. My Lóngxīng Tàiyáng—and yes, I do call it mine—has reached Neptune’s blue in the blink of an eye: peak velocity, 296,490 kilometers per second. Just thinking about it sends a shiver through me.
-I lift my eyes and force myself to take in the room.
-The staff is finally breathing again. Many have leaned back in their chairs, legs stretched out after hours of tension.
-The atmosphere feels like Mission Accomplished, but there is no real celebration—only scattered tài bàng le. The scattered 'well done's never swell into a chorus. Someone has applauded; most followed without much conviction, hands raised above their heads, eyes still glued to the holograms. Director Chen’s words from the day of the assignment echo in my mind:
-“The space race is an absolute national priority. They are asking us for the impossible. We are called upon to make it real.”
-We’ve poured our souls into this place for two years and four months. The effort bound us together, bound us like family. So why aren’t we embracing? Why aren’t we celebrating, moved to tears?
-We’re all seeing the same thing. Or rather—we’re not seeing it anymore.
-The probe’s silver cone has vanished from the screens. The holographic simulators show neither its outline nor any debris. We reached the Adams Ring, in the middle of the Brahic arcs. And then—nothing. The real-time sensors have gone silent, and they detected no explosion. The emergency systems are our last hope, but they transmit the old-fashioned way. The data will take hours to arrive.
-Zhang Mei is whispering something to the colleague next to her. I watch her: her slight frame, her short graying hair, the awkward way she’s twisted in her chair. I catch a fragment of what she says.
-“This doesn’t make any sense!”
-As she speaks, her index finger points to the quantum radio-spectrometer panel. In the projection each of us works with, that data sits at the bottom left—small, unobtrusive. The instrument has detected a continuous, persistent low-frequency wave: 432 cycles per second.
-Out of the corner of my eye, I see Yuzhe drag the information toward the center of the simulation to enlarge it. The signal originated four hours ago from Neptune’s orbit. Its echo reaches us now, just as the Lóngxīng disappears from all detection, as if it had evaporated. 432 Hz. Constant. For now, it’s all we have.
-The room begins to stir. Someone stands up. Finally, we start exchanging glances—we find each other again. Everyone is waiting for me to say something. I don’t feel ready.
-Fortunately, Xu steps in and takes the stage. He’s just stood up, wearing that gentlemanly bearing that earned him the nickname Hao ge.
-Our ‘good brother’ colleague begins to speak.
-“So—well—it went well! Yes, I know exactly what you’re all thinking, and I’m with you, of course. Still, allow me to point out that the emergency sensor data won’t reach Earth in less than four hours…”
-I silently thank Xu with all my heart. He's just taken on the burden of breaking the ice that had formed inside. The nickname suits him perfectly. I acknowledge him with a nod, inviting him to continue. We understand each other—he knows I trust him. He smiles, runs a hand through his hair, and goes on without hesitation.
-“We’ve practically been awake for two days—perhaps someone hasn’t noticed? And besides, people… no panic. An eighteen-ton probe isn’t a rabbit that disappears into a hat!”
-He pauses, letting the joke sink in, then brings his hands together as if in prayer.
-“So I suggest we all go upstairs for a proper nap, take a shower, and maybe get some food down. How about a nice bowl of jiaozi? There’s still a lot of work ahead—we need our energy back. We need clear heads.”
-Xu is composed and well groomed, as always; only a hint of stubble betrays his fatigue. The effort to appear calm and routinely professional is admirable. I hear the others talking, commenting on the limited data available. Many are nodding, supporting the proposal to take a break. The room fills with murmurs. They’re waiting for my final decision.
-A part of me stubbornly remains detached. I try to ground myself, to quiet the cacophony in my head. I gather what courage I can—I need to look the part. Rationally, resting really is the right choice. Responsibility weighs on me regardless.
-I breathe.
-I’m trying to find the right words.
-“Mission accomplished. We’ve just lived through an extraordinary experience—one none of us will ever forget. Data analysis will explain everything, but it requires focus and clarity. So the decision is made: we’ll meet back here in exactly six hours. Thank you all. You’ve been outstanding.”
-I let my arms fall to my sides. All I can picture is myself lying on a bed, staring at the ceiling for six hours. But time passes quickly, and tomorrow morning the reports won’t be our responsibility. Internal communications has already been activated; everything is properly compartmentalized.
-Much of this was prepared well in advance. The framework has been ready for months. The historic near-light-speed objective has been achieved; the rest will fade into the background. Those of us in the launch room will be consulted later—hopefully as little as possible. We can sleep on it for a few hours.
-The room slowly comes back to life. Voices overlap. Finally, some laughter, a few pats on the shoulder. The tension begins to ebb. The mood shifts toward the more rational decision. Inside me, there’s a strange emptiness. My stomach hasn’t sent me a signal in hours.
-Still, there’s one thing I’m relieved about: I managed to speak to the team with authority. It’s something I do every day, automatically, and have for years. This time, it felt like an exceptional feat.
-Not everyone seems convinced.
-At his station along the narrow side of the room, Yuzhe is still fiddling with the hologram, as he always does when something doesn’t add up.
-“Yuzhe, didn’t we say we were stopping?” I ask.
-“Just a moment… just a moment, boss!” he replies, hands still moving.
-“All right, all right. Then, before we go—let me ask you just one thing. Is it fair to say we reached almost ninety-nine percent of the speed of light?”
-It’s a deliberately neutral question—almost trivial.
-“Eh! Ninety-eight point nine percent, to be precise. The data confirms it!” he says, trying to sound definitive. Then he can’t help himself.
-“I’ve been calculating possible space-time interactions for the last ten minutes. I’ve gone through them thoroughly—or at least, I think I have… It looks like there are no significant effects, but…”
-“You know we worked safely on the relativistic implications. And besides, we lost it when it was almost stationary, not at peak velocity. It’s not even certain we won’t be able to reestablish contact. We’ll see. For now, we’ve decided to take a break.”
-I’m trying to convince him—and myself.
-He fidgets in his chair, shakes his head, keeps running his hands over his uniform trousers. His reaction doesn’t surprise me. After all, around here we all affectionately call him Xiao Yu—The Fool.
-And, as expected, he insists.
-“As for the velocity, yes…” he stammers. “We’re aligned with predictions… everything went as it should have… but—”
-“Let it go for now, Yuzhe. I understand what you’re getting at. There will be time to investigate.”
-I try to end the conversation, but stopping him once he’s started is like trying to stop a freight train.
-“I know the risk of losing it was high! But the radio telescopes… the spectrometer… I mean, what does it mean? This low-frequency wave wasn’t there before!”
-I have to look calm. In truth, I’m just as agitated as he is. I repeat that velocity was the objective—and the objective was achieved.
-“Of course. Objective reached. It went well,” he finally says, though it’s purely formulaic, devoid of conviction.
-I try to close with a joke.
-“And stop addressing me so formally, Yuzhe. I’ve told you that a thousand times.”
-“Certainly, Dr. Lin. I’ll try to remember,” he replies.
-Now he’s motionless, sullen. It’s clear he missed my playful tone. He’s about to shut down the simulations, frustration written all over him.
-Only then do I notice Xu—Hao ge—winking at me from the back of the room. He’s already convinced the others. Zhang Mei has finally left her station as well; she’s standing beside him now, visibly exhausted but smiling. In moments like this, Xu is unmatched. We understood each other perfectly, without a single word. 
-A faint buzzing fills my temples. We are truly exhausted.
-See you in six hours. Everything will be fine.
+   I haven't slept in thirty-four hours. I haven't eaten in 
+at least twenty-four. I've had only a few sips of water and 
+a cup of tea left forgotten on my desk. I don't dare think 
+about what my face must look like, or the state of my 
+hair. It doesn't matter, I tell myself. None of that matters. 
+We did it.
+   This is a historic event, one people will talk about for 
+centuries. Having played an active role in it feels unreal. 
+I have to keep reminding myself that it's real, that it 
+actually happened. My throat is dry, my lips feel rough, 
+my hands are trembling. The world feels thin, unreal, as 
+if I'm observing it from the outside. I hope it doesn't 
+show. I hope no one notices.
+   It's done. The target point of peak velocity has been 
+reached. Orbital insertion had only minimal chances of 
+success-no surprise there, even if we allowed ourselves 
+a little hope. The frozen text on the main screen reads: 10 
+hours, 26 minutes, 39 seconds. Distance: 4.4 billion 
+kilometers. My Lóngxing Tàiyáng-and yes, I do call it 
+mine-has reached Neptune's blue in the blink of an eye: 
+peak velocity, 296,490 kilometers per second. Just 
+thinking about it sends a shiver through me.
+   I lift my eyes and force myself to take in the room.
+   The staff is finally breathing again. Many have leaned 
+back in their chairs, legs stretched out after hours of 
+tension.
+   The atmosphere feels like Mission Accomplished, but 
+there is no real celebration-only scattered tài bàng le. 
+The scattered 'well done's never swell into a chorus. 
+Someone has applauded; most followed without much 
+conviction, hands raised above their heads, eyes still 
+glued to the holograms. Director Chen's words from the 
+day of the assignment echo in my mind:
+   "The space race is an absolute national priority. They 
+are asking us for the impossible. We are called upon to 
+make it real."
+   We've poured our souls into this place for two years 
+and four months. The effort bound us together, bound us 
+like family. So why aren't we embracing? Why aren't we 
+celebrating, moved to tears?
+   We're all seeing the same thing. Or rather-we're not 
+seeing it anymore.
+   The probe's silver cone has vanished from the screens. 
+The holographic simulators show neither its outline nor 
+any debris. We reached the Adams Ring, in the middle of 
+the Brahic arcs. And then-nothing. The real-time 
+sensors have gone silent, and they detected no explosion. 
+The emergency systems are our last hope, but they 
+transmit the old-fashioned way. The data will take hours 
+to arrive.
+   Zhang Mei is whispering something to the colleague 
+next to her. I watch her: her slight frame, her short 
+graying hair, the awkward way she's twisted in her chair. 
+I catch a fragment of what she says.
+   "This doesn't make any sense!"
+   As she speaks, her index finger points to the quantum 
+radio-spectrometer panel. In the projection each of us 
+works with, that data sits at the bottom left-small, 
+unobtrusive. The instrument has detected a continuous, 
+persistent low-frequency wave: 432 cycles per second.
+   Out of the corner of my eye, I see Yuzhe drag the 
+information toward the center of the simulation to 
+enlarge it. The signal originated four hours ago from 
+Neptune's orbit. Its echo reaches us now, just as the 
+Lóngxing disappears from all detection, as if it had 
+evaporated. 432 Hz. Constant. For now, it's all we have.
+   The room begins to stir. Someone stands up. Finally, 
+we start exchanging glances-we find each other again. 
+Everyone is waiting for me to say something. I don't feel 
+ready.
+   Fortunately, Xu steps in and takes the stage. He's just 
+stood up, wearing that gentlemanly bearing that earned 
+him the nickname Hao ge.
+   Our 'good brother' colleague begins to speak.
+   "So-well-it went well! Yes, I know exactly what 
+you're all thinking, and I'm with you, of course. Still, 
+allow me to point out that the emergency sensor data 
+won't reach Earth in less than four hours..."
+   I silently thank Xu with all my heart. He's just taken 
+on the burden of breaking the ice that had formed inside. 
+The nickname suits him perfectly. I acknowledge him 
+with a nod, inviting him to continue. We understand each 
+other-he knows I trust him. He smiles, runs a hand 
+through his hair, and goes on without hesitation.
+   "We've practically been awake for two days-perhaps 
+someone hasn't noticed? And besides, people... no panic. 
+An eighteen-ton probe isn't a rabbit that disappears into 
+a hat!"
+   He pauses, letting the joke sink in, then brings his 
+hands together as if in prayer.
+   "So I suggest we all go upstairs for a proper nap, take a 
+shower, and maybe get some food down. How about a nice 
+bowl of jiaozi? There's still a lot of work ahead-we need 
+our energy back. We need clear heads."
+   Xu is composed and well groomed, as always; only a 
+hint of stubble betrays his fatigue. The effort to appear 
+calm and routinely professional is admirable. I hear the 
+others talking, commenting on the limited data available. 
+Many are nodding, supporting the proposal to take a 
+break. The room fills with murmurs. They're waiting for 
+my final decision.
+   A part of me stubbornly remains detached. I try to 
+ground myself, to quiet the cacophony in my head. I 
+gather what courage I can-I need to look the part. 
+Rationally, resting really is the right choice. 
+Responsibility weighs on me regardless.
+   I breathe.
+   I'm trying to find the right words.
+   "Mission accomplished. We've just lived through an 
+extraordinary experience-one none of us will ever 
+forget. Data analysis will explain everything, but it 
+requires focus and clarity. So the decision is made: we'll 
+meet back here in exactly six hours. Thank you all. You've 
+been outstanding."
+   I let my arms fall to my sides. All I can picture is 
+myself lying on a bed, staring at the ceiling for six hours. 
+But time passes quickly, and tomorrow morning the 
+reports won't be our responsibility. Internal 
+communications has already been activated; everything is 
+properly compartmentalized.
+   Much of this was prepared well in advance. The 
+framework has been ready for months. The historic near-
+light-speed objective has been achieved; the rest will fade 
+into the background. Those of us in the launch room will 
+be consulted later-hopefully as little as possible. We can 
+sleep on it for a few hours.
+   The room slowly comes back to life. Voices overlap. 
+Finally, some laughter, a few pats on the shoulder. The 
+tension begins to ebb. The mood shifts toward the more 
+rational decision. Inside me, there's a strange emptiness. 
+My stomach hasn't sent me a signal in hours.
+   Still, there's one thing I'm relieved about: I managed to 
+speak to the team with authority. It's something I do 
+every day, automatically, and have for years. This time, it 
+felt like an exceptional feat.
+   Not everyone seems convinced.
+   At his station along the narrow side of the room, 
+Yuzhe is still fiddling with the hologram, as he always 
+does when something doesn't add up.
+   "Yuzhe, didn't we say we were stopping?" I ask.
+   "Just a moment... just a moment, boss!" he replies, 
+hands still moving.
+   "All right, all right. Then, before we go-let me ask you 
+just one thing. Is it fair to say we reached almost ninety-
+nine percent of the speed of light?"
+   It's a deliberately neutral question-almost trivial.
+   "Eh! Ninety-eight point nine percent, to be precise. 
+The data confirms it!" he says, trying to sound definitive. 
+Then he can't help himself.
+   "I've been calculating possible space-time interactions 
+for the last ten minutes. I've gone through them 
+thoroughly-or at least, I think I have... It looks like 
+there are no significant effects, but..."
+   "You know we worked safely on the relativistic 
+implications. And besides, we lost it when it was almost 
+stationary, not at peak velocity. It's not even certain we 
+won't be able to reestablish contact. We'll see. For now, 
+we've decided to take a break."
+   I'm trying to convince him-and myself.
+   He fidgets in his chair, shakes his head, keeps running 
+his hands over his uniform trousers. His reaction doesn't 
+surprise me. After all, around here we all affectionately 
+call him Xiao Yu-The Fool.
+   And, as expected, he insists.
+   "As for the velocity, yes..." he stammers. "We're 
+aligned with predictions... everything went as it should 
+have... but-"
+   "Let it go for now, Yuzhe. I understand what you're 
+getting at. There will be time to investigate."
+   I try to end the conversation, but stopping him once 
+he's started is like trying to stop a freight train.
+   "I know the risk of losing it was high! But the radio 
+telescopes... the spectrometer... I mean, what does it 
+mean? This low-frequency wave wasn't there before!"
+   I have to look calm. In truth, I'm just as agitated as he 
+is. I repeat that velocity was the objective-and the 
+objective was achieved.
+   "Of course. Objective reached. It went well," he finally 
+says, though it's purely formulaic, devoid of conviction.
+   I try to close with a joke.
+   "And stop addressing me so formally, Yuzhe. I've told 
+you that a thousand times."
+   "Certainly, Dr. Lin. I'll try to remember," he replies.
+   Now he's motionless, sullen. It's clear he missed my 
+playful tone. He's about to shut down the simulations, 
+frustration written all over him.
+   Only then do I notice Xu-Hao ge-winking at me 
+from the back of the room. He's already convinced the 
+others. Zhang Mei has finally left her station as well; 
+she's standing beside him now, visibly exhausted but 
+smiling. In moments like this, Xu is unmatched. We 
+understood each other perfectly, without a single word. 
+   A faint buzzing fills my temples. We are truly 
+exhausted.
+   See you in six hours. Everything will be fine. 
