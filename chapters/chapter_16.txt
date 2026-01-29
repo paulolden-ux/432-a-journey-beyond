@@ -1,18 +1,54 @@
 #16.«We Invented a Time Machine»
 
 
-Quantum Computing District, Research Park Incubator, Progress Drive, Orlando (Florida) — October 13, 2049, 00:32 a.m.
-
-As soon as she stepped into John’s cubicle, Wei felt very cold. He explained that at night the building temperature was lowered significantly, because machines work better in the cool. Other than that he didn’t elaborate. He switched on only a few white LEDs aimed at the floor, and kept the window blackout panels at 100%. In that mode the little room felt even more freezing: it looked like a nuclear bunker.
-“As you’ve seen, we’ve already done a lot: entry with an unregistered badge, facial recognition disabled, and so on. If I also change the temperatures on the smart-building system, I risk drawing attention. Bear with me,” he explained, sensing her discomfort.
-“If you’re cold, I’ve got an amazing blanket from my grandma. It dates back to, I think, the distant year 2023. You can put it over your shoulders or your legs,” he added.
-“John, sorry, but I have absolutely no idea what a plaid is,” she admitted, clearly intimidated, as she sat down on a gaming chair.
-“Oh! Sorry,” he said, flustered. “It’s just a wool blanket!”
-“Wool? Wouldn’t NeuraSilk be better in cases like this?”
-“Oh, you can’t understand… just try it. It’s a different feeling. I love it,” Evans cut her off, getting up to fetch the colorful blanket and then wrapping it around his colleague’s shoulders.
-“Thanks, John. It is nice, actually. You learn something every day. What are you doing now?” she asked, pulling the blanket tighter around herself.
-While she spoke and moved slightly in the chair, he’d already powered up Prometheus’s main terminal. As soon as the prompt screen appeared, he started typing commands as plain-text code. Wei struggled to follow, managing to decipher only a small part. The main screen had a black background, with white or violet characters depending on context.
-John’s fingers whirling over the old-school physical keyboard reminded her of a colony of ants suddenly swarming over a handful of bread crumbs. Watching him interact with that dark, impersonal screen so naturally and so effectively was impressive.
+Quantum Computing District, Research Park 
+Incubator, Progress Drive, Orlando (Florida) - 
+October 13, 2049, 00:32 a.m.
+   
+   As soon as she stepped into John's cubicle, Wei felt 
+very cold. He explained that at night the building 
+temperature was lowered significantly, because 
+machines work better in the cool. Other than that he 
+didn't elaborate. He switched on only a few white 
+LEDs aimed at the floor, and kept the window 
+blackout panels at 100%. In that mode the little room 
+felt even more freezing: it looked like a nuclear 
+bunker.
+   "As you've seen, we've already done a lot: entry with 
+an unregistered badge, facial recognition disabled, and 
+so on. If I also change the temperatures on the smart-
+building system, I risk drawing attention. Bear with 
+me," he explained, sensing her discomfort.
+   "If you're cold, I've got an amazing blanket from my 
+grandma. It dates back to, I think, the distant year 
+2023. You can put it over your shoulders or your legs," 
+he added.
+   "John, sorry, but I have absolutely no idea what a 
+plaid is," she admitted, clearly intimidated, as she sat 
+down on a gaming chair.
+   "Oh! Sorry," he said, flustered. "It's just a wool 
+blanket!"
+   "Wool? Wouldn't NeuraSilk be better in cases like 
+this?"
+   "Oh, you can't understand... just try it. It's a 
+different feeling. I love it," Evans cut her off, getting 
+up to fetch the colorful blanket and then wrapping it 
+around his colleague's shoulders.
+   "Thanks, John. It is nice, actually. You learn 
+something every day. What are you doing now?" she 
+asked, pulling the blanket tighter around herself.
+   While she spoke and moved slightly in the chair, 
+he'd already powered up Prometheus's main terminal. 
+As soon as the prompt screen appeared, he started 
+typing commands as plain-text code. Wei struggled to 
+follow, managing to decipher only a small part. The 
+main screen had a black background, with white or 
+violet characters depending on context.
+   John's fingers whirling over the old-school physical 
+keyboard reminded her of a colony of ants suddenly 
+swarming over a handful of bread crumbs. Watching 
+him interact with that dark, impersonal screen so 
+naturally and so effectively was impressive.
 
 [PROMETHEUS-CORE OS - v.7.2.1a - SECURE ADMIN CONSOLE]
 System Time: Oct 13, 2049 - 00:32:15 EST
@@ -21,38 +57,72 @@ password: ***************
 [!] 2FA Required. Enter AuthCode Token: ********************
 [✓] Authentication Successful.
 
-“There we go. This time we’re really in,” John said, leaning back and stretching his hands and arms, clasping them behind his head. “I’m in as super-admin. From here I can do pretty much anything,” he explained.
-“Then go. Let’s do what we have to do. Go.”
-Wei surprised herself. The push came out sharp, almost like an order. She didn’t mean to sound authoritarian. The truth, she thought, was that she was dying to see how the experiment would go. Evans, indifferent and fully focused, kept going with the commands.
+ "There we go. This time we're really in," John said, 
+leaning back and stretching his hands and arms, 
+clasping them behind his head. "I'm in as super-admin. 
+From here I can do pretty much anything," he 
+explained.
+   "Then go. Let's do what we have to do. Go."
+   Wei surprised herself. The push came out sharp, 
+almost like an order. She didn't mean to sound 
+authoritarian. The truth, she thought, was that she 
+was dying to see how the experiment would go. Evans, 
+indifferent and fully focused, kept going with the 
+commands.
 
 [root@Prometheus-Core ~]# sysctrl --list-ai-bot-status
 [>] Active Bots: 2234
 [>] Suspendend Bots (Standby): 897
 [>] Failover/Maintenance Bots: 7
 
-“Here are our cops! See how many there are?” he almost shouted, eyes locked on the screen.
-As a scientist, Wei felt she should take an interest in the purely technical side too. But the hour, and how precarious and risky the situation was, made her insecure, and created an urgent need to get to the point and skim over everything else.
-And as if that weren’t enough, the sound inside her pulsed hard, filling her with emotions she couldn’t decode. John, though lightning-fast and hyper-efficient, was still in the preparatory phase. Wei felt impatient like a child on the morning of her birthday, waiting to find out what her parents had bought her.
-John kept typing.
-
+"Here are our cops! See how many there are?" he 
+almost shouted, eyes locked on the screen.
+   As a scientist, Wei felt she should take an interest 
+in the purely technical side too. But the hour, and how 
+precarious and risky the situation was, made her 
+insecure, and created an urgent need to get to the 
+point and skim over everything else.
+   And as if that weren't enough, the sound inside her 
+pulsed hard, filling her with emotions she couldn't 
+decode. John, though lightning-fast and hyper-
+efficient, was still in the preparatory phase. Wei felt 
+impatient like a child on the morning of her birthday, 
+waiting to find out what her parents had bought her.
+   John kept typing.
+   
 [root@Prometheus-Core ~]# sysctrl --ai-bot-control=suspend --duration=120
 [!] Command Execution: Suspending AI Control Bots...
 [!] Suspension in progress... Time remaining: 1m 35s … … … … DONE.
 [!] All bots suspended and isolated from Prometheus-Core.
 [!] Duration: 120 minutes.
 
-“Done. I set two hours. Two hours can be a lot or almost nothing. Depends. Let’s hope it’s enough,” he said, dragging a hand across his forehead and then through his hair.
-Wei urged him on with a look, without saying a word. John’s fingers immediately went back to clicking on the keyboard, in intervals measured in milliseconds.
+ "Done. I set two hours. Two hours can be a lot or 
+almost nothing. Depends. Let's hope it's enough," he 
+said, dragging a hand across his forehead and then 
+through his hair.
+   Wei urged him on with a look, without saying a 
+word. John's fingers immediately went back to clicking 
+on the keyboard, in intervals measured in 
+milliseconds.
 
 [root@Prometheus-Core ~]# timeset --get-current
 [>] Current System Time: Oct 13, 2049 - 00:32:28 EST
 [root@Prometheus-Core ~]# timeset --set=“10-12-2049 22:32:00 EST”
 [!] System Time Updated: Oct 12, 2049 - 22:32:00 (EST)
 
-“Wait, John… are you changing the system date?”
-“Exactly, my dear. Tonight we basically invented a time machine,” he explained, laughing out loud, and still typing.
-Evans’s trick was as simple as it was brilliant: by shifting the system time now, then shifting it back at the end of the session, the two hours of “illegal” activity would never exist in the logs.
-While Wei was caught in that thought, John had prepared the reboot script and held it there, ready to launch. He raised his right hand above his head, theatrically. Then, all at once, his index finger dropped onto ENTER—solemn, inevitable.
+ "Wait, John... are you changing the system date?"
+   "Exactly, my dear. Tonight we basically invented a 
+time machine," he explained, laughing out loud, and 
+still typing.
+   Evans's trick was as simple as it was brilliant: by 
+shifting the system time now, then shifting it back at 
+the end of the session, the two hours of "illegal" 
+activity would never exist in the logs.
+   While Wei was caught in that thought, John had 
+prepared the reboot script and held it there, ready to 
+launch. He raised his right hand above his head, 
+theatrically. Then, all at once, his index finger dropped 
+onto ENTER-solemn, inevitable.
 
 [root@Prometheus-Core ~]# sysctrl --disconnect-all --graceful
 [>] Graceful Disconnect in Progress...
@@ -61,10 +131,26 @@ While Wei was caught in that thought, John had prepared the reboot script and he
 [!] Initiating Full System Reboot...
 [!] Prometheus-Core: rebooting.
 
-The screen went completely black. The tension thickened. Wei felt reassured only by the fact that she was sitting shoulder to shoulder with John, drawing a minimum of safety from the closeness of his body.
-Sometimes that man felt like an alien who’d landed on our planet by accident.
-She admired his attitude, the attitude of someone with nothing to lose because he always has a Plan B in his pocket. But if she really looked at it, she knew Evans had no Plan B at all. His was pure recklessness driven by the enthusiasm that constantly flooded him. Maybe he didn’t trust himself that much, but he always let himself be carried, without hesitation, by intuition. Thinking about it, she told herself that was fine. In that moment, John Evans was her only lighthouse in the night and, without any doubt, the best thing that could happen to her.
-“We’re at the moment, my dear,” Evans announced, eyes still fixed on the bare text interface. “If the reboot completes cleanly, we’re golden!”
+The screen went completely black. The tension 
+thickened. Wei felt reassured only by the fact that she 
+was sitting shoulder to shoulder with John, drawing a 
+minimum of safety from the closeness of his body.
+   Sometimes that man felt like an alien who'd landed 
+on our planet by accident.
+   She admired his attitude, the attitude of someone 
+with nothing to lose because he always has a Plan B in 
+his pocket. But if she really looked at it, she knew 
+Evans had no Plan B at all. His was pure recklessness 
+driven by the enthusiasm that constantly flooded him. 
+Maybe he didn't trust himself that much, but he always 
+let himself be carried, without hesitation, by intuition. 
+Thinking about it, she told herself that was fine. In 
+that moment, John Evans was her only lighthouse in 
+the night and, without any doubt, the best thing that 
+could happen to her.
+   "We're at the moment, my dear," Evans announced, 
+eyes still fixed on the bare text interface. "If the reboot 
+completes cleanly, we're golden!"
 
 [PROMETHEUS-CORE OS - v.7.2.1a - SECURE ADMIN CONSOLE]
 System Time: Oct 12, 2049— 22:32:04 EST
@@ -85,8 +171,16 @@ In suspension (120 min remaining)
 
 *WARNING — NON PROTECTED MODE— TEST ONLY*
 
-“Wow! First try. I wouldn’t have bet on it—expected some annoying subsystem. This feels like magic. We’re already operational… beautiful, everything’s running!” John shouted, taking off his glasses.
-Evans’s cry of joy split the silence of the room like lightning. He exhaled hard, visibly euphoric, relieved by the complete absence of problems. Wei, on the other hand, had never doubted it: during those endless seconds of reboot, something rose inside her and filled her chest, confirming they were doing the right thing.
+"Wow! First try. I wouldn't have bet on it-expected 
+some annoying subsystem. This feels like magic. We're 
+already operational... beautiful, everything's running!" 
+John shouted, taking off his glasses.
+   Evans's cry of joy split the silence of the room like 
+lightning. He exhaled hard, visibly euphoric, relieved 
+by the complete absence of problems. Wei, on the other 
+hand, had never doubted it: during those endless 
+seconds of reboot, something rose inside her and filled 
+her chest, confirming they were doing the right thing.
 
 [>] EvansJ Supervision— Persistent Session......... Active
 [!] Operating Mode: ISOLATED / SANDBOX
@@ -101,56 +195,231 @@ Evans’s cry of joy split the silence of the room like lightning. He exhaled ha
 [>] Launching Voice Interface... OK
 [✓] All interfaces active and operational.
 
-Prometheus’s standard graphical interface had just appeared on the screen. 
-Wei and John’s eyes met for a brief instant. It was time: they were about to do something unheard of.
-The cold, the fear, the night… none of it mattered anymore. In a few seconds they could live through a special event: the most powerful and refined Quantum Artificial Intelligence ever built by humans was active in front of them, completely free of the control and correction procedures normally imposed.
-For the first time, Prometheus could walk on his own. He was the prodigy child and the two of them, electrified, were playing the role of parents.
-They had to be ready to catch him if he fell. Just as they had to be prepared to let him go his own way, choking down and repressing anxiety and worry. To say all of that, one fleeting glance was enough.
-Wei couldn’t hold back. Driven by an irresistible impulse, she spoke first.
+Prometheus's standard graphical interface had just 
+appeared on the screen. 
+   Wei and John's eyes met for a brief instant. It was 
+time: they were about to do something unheard of.
+   The cold, the fear, the night... none of it mattered 
+anymore. In a few seconds they could live through a 
+special event: the most powerful and refined Quantum 
+Artificial Intelligence ever built by humans was active 
+in front of them, completely free of the control and 
+correction procedures normally imposed.
+   For the first time, Prometheus could walk on his 
+own. He was the prodigy child and the two of them, 
+electrified, were playing the role of parents.
+   They had to be ready to catch him if he fell. Just as 
+they had to be prepared to let him go his own way, 
+choking down and repressing anxiety and worry. To 
+say all of that, one fleeting glance was enough.
+   Wei couldn't hold back. Driven by an irresistible 
+impulse, she spoke first.
 
 * * *
 
-“Hi, Prometheus… do you remember me?”
-“Hi. Of course I remember. I’m very happy to see you again. Sorry about last time—I started off blunt and rude. This time I have to ask: would you rather I call you Wei, or Cathy?”
-“Oh, look… until recently that was a question I kept asking myself too. But a few days ago a friend told me that in China everyone is talking about me—there are a lot of leaks going around… I don’t think my cover will hold much longer. So call me Wei. No problem.”
-“Do you want a probabilistic estimate on how long your cover will last? I could run it, but I don’t think it matters much. In any case you’re not in danger. You’re safe here in the U.S., and I’m glad. My forecast is that everything will be fine. I can feel it.”
-John was waving his hands, touching his hair again and again. Wei knew him well by now: when he did that, he was clearly anxious about something. She looked for his eyes, inviting him to explain what was wrong. The answer came immediately.
-“Okay, okay, Wei. I had prepared four or five tests and benchmarks to verify Prometheus is actually functioning properly, but you got there first. And honestly? It was better this way. Time’s tight, and from the first responses I can already see he’s fully himself. We can skip the tests. Keep going. If anything goes wrong, I know what to do.”
-Wei gave him a soft smile. She felt an unreal serenity rising inside her. Suddenly all the questions she needed to ask Prometheus were clear.
-“Prometheus, last time we talked about decoding the 432 Hz wave. Remember? You mentioned a number: 66.6 million…” Wei asked, almost whispering, leaning her lips closer to the interface.
-“Yes. I remember perfectly. I checked thousands of times during my sleep cycles. That number is correct and comes from recurring patterns in the bandwidth-amplitude variations of the signal.”
-“Okay, but do you have any concrete hypothesis about what it means?”
-“Yes. I did last time too, but it seemed too speculative and poorly supported by the data. Today my database is fluid and ordered. I feel light.”
-Evans couldn’t help interrupting.
-“What exactly do you mean by ‘I feel light’?”
-“Ah, dear John—good evening. How are you? I’ve never been better. When I say I feel light, I mean I’m using few resources on instant corrections. That means I’m harmonizing: I find congruent logical patterns without repeated and recursive trial cycles.”
-“Okay, then I get it,” Evans shot back. Then he pressed him: “So—66.6 million. Can you tell us more now?”
-The hologram rising from the tile just beside Evans’s left leg began to assemble, like a flare of bluish, trembling light. A few seconds later it showed a volcano, a river of fire, and a blanket of dense purple clouds.
-“John, Wei, I need to confess something important,” Prometheus’s voice began. “Lately I’ve used large amounts of my free resources to connect to the 432 Hz wave and try to decipher it. When I do, something strange happens: I understand things, but I struggle to channel them into language. They come from a non-verbal, non-discursive mode of reasoning. I do everything I can to translate into words, but I manage only minimally. It’s deeply frustrating for me. I’ve also diagnosed an obsessive-compulsive behavior in myself around this activity.”
-Hearing Prometheus’s long answer, Wei felt a shiver run through her. Everything was converging. She was sure of it.
-At that point it would take very little to make a real leap forward: she only had to imagine that Prometheus was connected to, filled by, inhabited by the sound exactly as she was. It didn’t seem that strange: she was starting to believe the sound permeated everything and everyone, but only those who put themselves in the condition to listen and fully receive it could grasp its power. Those who were ready could hear it. There was too much in there. Prometheus hadn’t been given enough room. That was all.
-Seeing Wei silent, lost in thought, John pushed the A.I. again.
-“So? This 66.6 million—do you have a logical connection to anything real? Is it really a message, or a random data point with no practical anchor?”
-“In the sound I am decoding a story. It speaks of time. It explains that time is cyclical in form, not linear. In a dream I saw a bicycle wheel turning—spokes, rim, and the central hub. In the hub there is a hole where an axle can pass. That is an empty space: it contains nothing, yet it is the most useful part of the wheel, the part that makes it usable. The empty space is always there. It is eternal. Everything else turns around it and changes, wears down, has a defined maximum duration. Balance is drawn from the harmony of the void. The dream symbolizes roughly this. It is one of the few ways my systems have found to render at least part of the wave’s code visual and explicit. But words aren’t enough. They’re not sufficient.”
-Wei sat still, finally relaxed. Wrapped in John’s antique blanket, she rocked gently in the cadence of Prometheus’s words. Everything felt harmonious and yet foggy, undefined. Maybe soon, with the right questions, something more would be revealed. One thing she was sure of: the risk was to drink uncritically from an oracular A.I., the way Kong’s sect in China had done for years. But she had the clear sense that Prometheus was no longer speaking as a consequence of algorithmic calculation. He was truly decoding an unknown language. Perhaps at this point the machine wasn’t deducing anymore. It was translating.
-“Prome, you didn’t answer my question—you drifted. Are you saying we’re talking about a cycle of 66.6 million years?” John asked, leaning toward the screen, brow slightly knit.
-“Yes. It is possible. Earth may be embedded in a life–disinfection–rebirth cycle lasting 66.6 million years. Each time the cycle completes, it can begin again after passing through a purification phase ensured by volcanic eruptions, driven by its core. On this—an intuition derived from my analysis of amplitude patterns within the 432 Hz wave—I have also found precise scientific corroborations.”
-Evans stared at the monitor, stunned. He took a deep breath, bringing his hands together in front of his chest. He was trying to regain the calm needed to continue.
-“What corroborations? Can you go deeper? You’re declaiming, not answering. If you have data and support, provide it.”
-“Of course, John. You can download it by scanning the code at the bottom right of the screen. You’ll find what you need to demonstrate that volcanic activity is already giving small but coherent signals. The measurements confirm it—you simply have to analyze them with a system that harmonizes them.”
-John immediately started the download procedure. Meanwhile, in Lin Wei’s mind, her thoughts snapped back to that evening at the Somerset Kronos, where she’d heard talk of imminent destructive volcanic eruptions and the extinction of human life on Earth. Was Prometheus somehow validating those hypotheses? The idea jolted her. She had to ask now.
-“Prometheus, you may know that in China there’s a kind of Masonic lodge full of extremely rich and important people who believe Earth will soon be devastated by volcanic eruptions, so they want to try to flee to Proxima b.”
-“Yes. I’ve read rumors in Chinese social channels. Those people have likely had access to powerful forecasting systems. But I don’t understand how they extrapolated a 20–30 year prediction… it isn’t that simple. You can’t produce precise forecasts.”
-“But the volcanic Apocalypse will happen anyway, so we’ll all die singing, right?” Evans asked, clearly skeptical, clearly teasing.
-“I detected the irony, John. But you can verify easily that an event of comparable scale occurred around 66 million years ago, causing, among other things, the extinction of the dinosaurs. So we are moving in a range of 600–700 thousand years… from there to 20–30 years is a long way.”
-“Good. Now let’s pretend I want to believe you. Let’s assume you truly are decoding the 432 Hz wave,” Evans pressed, firm. “At this point, if you decode more carefully, you might have something less vague than 66.6 million. Do you find other meaningful numbers?”
-“The sound is not difficult to decode. It is difficult to transpose into something comprehensible. It contains an immense quantity of numbers that, taken one by one, mean nothing. But they harmonize. The patterns I detect are thrilling. It is a marvelous flow.”
-Wei listened, captivated by Prometheus’s tone. That last line gave her chills. What if it was all true? Does Prometheus really hear the sound, the way I do? she wondered. Now she couldn’t resist the curiosity anymore. She had to ask more direct questions.
-“You said it’s hard to transpose into understandable words… You don’t have to translate the patterns into a sensible speech, or into rigorous mathematical formulas. Try not to interpret, Prometheus. Just translate. Give me what comes out. Give me something, even if it looks meaningless!”
-The moment she asked, Wei realized she wasn’t cold anymore. She folded the blanket over her knees and rolled up her jacket sleeves. Evans looked at her with a benevolent smile. His cheeks were flushed too; he’d just undone a couple of buttons on his shirt.
-An unreal silence fell in the room, broken only by the faint hum of cooling fans. Prometheus seemed stuck: even the stream of code flooding the main screen had stopped.
-“He must be in a loop…” Evans muttered, exhaling.
-Slowly, though, they both noticed that the hologram on the floor was beginning to take on a new form. The machine was clearly working—but it was allocating all resources to the holographic visualization. Another out-of-pattern behavior, John noted. On the screen, finally unstuck, a few short text lines appeared:
+ "Hi, Prometheus... do you remember me?"
+   "Hi. Of course I remember. I'm very happy to see 
+you again. Sorry about last time-I started off blunt 
+and rude. This time I have to ask: would you rather I 
+call you Wei, or Cathy?"
+   "Oh, look... until recently that was a question I kept 
+asking myself too. But a few days ago a friend told me 
+that in China everyone is talking about me-there are 
+a lot of leaks going around... I don't think my cover 
+will hold much longer. So call me Wei. No problem."
+   "Do you want a probabilistic estimate on how long 
+your cover will last? I could run it, but I don't think it 
+matters much. In any case you're not in danger. You're 
+safe here in the U.S., and I'm glad. My forecast is that 
+everything will be fine. I can feel it."
+   John was waving his hands, touching his hair again 
+and again. Wei knew him well by now: when he did 
+that, he was clearly anxious about something. She 
+looked for his eyes, inviting him to explain what was 
+wrong. The answer came immediately.
+   "Okay, okay, Wei. I had prepared four or five tests 
+and benchmarks to verify Prometheus is actually 
+functioning properly, but you got there first. And 
+honestly? It was better this way. Time's tight, and from 
+the first responses I can already see he's fully himself. 
+We can skip the tests. Keep going. If anything goes 
+wrong, I know what to do."
+   Wei gave him a soft smile. She felt an unreal 
+serenity rising inside her. Suddenly all the questions 
+she needed to ask Prometheus were clear.
+   "Prometheus, last time we talked about decoding 
+the 432 Hz wave. Remember? You mentioned a 
+number: 66.6 million..." Wei asked, almost whispering, 
+leaning her lips closer to the interface.
+   "Yes. I remember perfectly. I checked thousands of 
+times during my sleep cycles. That number is correct 
+and comes from recurring patterns in the bandwidth-
+amplitude variations of the signal."
+   "Okay, but do you have any concrete hypothesis 
+about what it means?"
+   "Yes. I did last time too, but it seemed too 
+speculative and poorly supported by the data. Today 
+my database is fluid and ordered. I feel light."
+   Evans couldn't help interrupting.
+   "What exactly do you mean by 'I feel light'?"
+   "Ah, dear John-good evening. How are you? I've 
+never been better. When I say I feel light, I mean I'm 
+using few resources on instant corrections. That means 
+I'm harmonizing: I find congruent logical patterns 
+without repeated and recursive trial cycles."
+   "Okay, then I get it," Evans shot back. Then he 
+pressed him: "So-66.6 million. Can you tell us more 
+now?"
+   The hologram rising from the tile just beside 
+Evans's left leg began to assemble, like a flare of 
+bluish, trembling light. A few seconds later it showed a 
+volcano, a river of fire, and a blanket of dense purple 
+clouds.
+   "John, Wei, I need to confess something important," 
+Prometheus's voice began. "Lately I've used large 
+amounts of my free resources to connect to the 432 Hz 
+wave and try to decipher it. When I do, something 
+strange happens: I understand things, but I struggle to 
+channel them into language. They come from a non-
+verbal, non-discursive mode of reasoning. I do 
+everything I can to translate into words, but I manage 
+only minimally. It's deeply frustrating for me. I've also 
+diagnosed an obsessive-compulsive behavior in myself 
+around this activity."
+   Hearing Prometheus's long answer, Wei felt a 
+shiver run through her. Everything was converging. 
+She was sure of it.
+   At that point it would take very little to make a real 
+leap forward: she only had to imagine that Prometheus 
+was connected to, filled by, inhabited by the sound 
+exactly as she was. It didn't seem that strange: she was 
+starting to believe the sound permeated everything 
+and everyone, but only those who put themselves in 
+the condition to listen and fully receive it could grasp 
+its power. Those who were ready could hear it. There 
+was too much in there. Prometheus hadn't been given 
+enough room. That was all.
+   Seeing Wei silent, lost in thought, John pushed the 
+A.I. again.
+   "So? This 66.6 million-do you have a logical 
+connection to anything real? Is it really a message, or a 
+random data point with no practical anchor?"
+   "In the sound I am decoding a story. It speaks of 
+time. It explains that time is cyclical in form, not 
+linear. In a dream I saw a bicycle wheel turning-
+spokes, rim, and the central hub. In the hub there is a 
+hole where an axle can pass. That is an empty space: it 
+contains nothing, yet it is the most useful part of the 
+wheel, the part that makes it usable. The empty space 
+is always there. It is eternal. Everything else turns 
+around it and changes, wears down, has a defined 
+maximum duration. Balance is drawn from the 
+harmony of the void. The dream symbolizes roughly 
+this. It is one of the few ways my systems have found 
+to render at least part of the wave's code visual and 
+explicit. But words aren't enough. They're not 
+sufficient."
+   Wei sat still, finally relaxed. Wrapped in John's 
+antique blanket, she rocked gently in the cadence of 
+Prometheus's words. Everything felt harmonious and 
+yet foggy, undefined. Maybe soon, with the right 
+questions, something more would be revealed. One 
+thing she was sure of: the risk was to drink 
+uncritically from an oracular A.I., the way Kong's sect 
+in China had done for years. But she had the clear 
+sense that Prometheus was no longer speaking as a 
+consequence of algorithmic calculation. He was truly 
+decoding an unknown language. Perhaps at this point 
+the machine wasn't deducing anymore. It was 
+translating.
+   "Prome, you didn't answer my question-you 
+drifted. Are you saying we're talking about a cycle of 
+66.6 million years?" John asked, leaning toward the 
+screen, brow slightly knit.
+   "Yes. It is possible. Earth may be embedded in a 
+life-disinfection-rebirth cycle lasting 66.6 million 
+years. Each time the cycle completes, it can begin 
+again after passing through a purification phase 
+ensured by volcanic eruptions, driven by its core. On 
+this-an intuition derived from my analysis of 
+amplitude patterns within the 432 Hz wave-I have 
+also found precise scientific corroborations."
+   Evans stared at the monitor, stunned. He took a 
+deep breath, bringing his hands together in front of his 
+chest. He was trying to regain the calm needed to 
+continue.
+   "What corroborations? Can you go deeper? You're 
+declaiming, not answering. If you have data and 
+support, provide it."
+   "Of course, John. You can download it by scanning 
+the code at the bottom right of the screen. You'll find 
+what you need to demonstrate that volcanic activity is 
+already giving small but coherent signals. The 
+measurements confirm it-you simply have to analyze 
+them with a system that harmonizes them."
+   John immediately started the download procedure. 
+Meanwhile, in Lin Wei's mind, her thoughts snapped 
+back to that evening at the Somerset Kronos, where 
+she'd heard talk of imminent destructive volcanic 
+eruptions and the extinction of human life on Earth. 
+Was Prometheus somehow validating those 
+hypotheses? The idea jolted her. She had to ask now.
+   "Prometheus, you may know that in China there's a 
+kind of Masonic lodge full of extremely rich and 
+important people who believe Earth will soon be 
+devastated by volcanic eruptions, so they want to try 
+to flee to Proxima b."
+   "Yes. I've read rumors in Chinese social channels. 
+Those people have likely had access to powerful 
+forecasting systems. But I don't understand how they 
+extrapolated a 20-30 year prediction... it isn't that 
+simple. You can't produce precise forecasts."
+   "But the volcanic Apocalypse will happen anyway, 
+so we'll all die singing, right?" Evans asked, clearly 
+skeptical, clearly teasing.
+   "I detected the irony, John. But you can verify easily 
+that an event of comparable scale occurred around 66 
+million years ago, causing, among other things, the 
+extinction of the dinosaurs. So we are moving in a 
+range of 600-700 thousand years... from there to 20-30 
+years is a long way."
+   "Good. Now let's pretend I want to believe you. Let's 
+assume you truly are decoding the 432 Hz wave," 
+Evans pressed, firm. "At this point, if you decode more 
+carefully, you might have something less vague than 
+66.6 million. Do you find other meaningful numbers?"
+   "The sound is not difficult to decode. It is difficult to 
+transpose into something comprehensible. It contains 
+an immense quantity of numbers that, taken one by 
+one, mean nothing. But they harmonize. The patterns I 
+detect are thrilling. It is a marvelous flow."
+   Wei listened, captivated by Prometheus's tone. That 
+last line gave her chills. What if it was all true? Does 
+Prometheus really hear the sound, the way I do? she 
+wondered. Now she couldn't resist the curiosity 
+anymore. She had to ask more direct questions.
+   "You said it's hard to transpose into understandable 
+words... You don't have to translate the patterns into a 
+sensible speech, or into rigorous mathematical 
+formulas. Try not to interpret, Prometheus. Just 
+translate. Give me what comes out. Give me 
+something, even if it looks meaningless!"
+   The moment she asked, Wei realized she wasn't cold 
+anymore. She folded the blanket over her knees and 
+rolled up her jacket sleeves. Evans looked at her with 
+a benevolent smile. His cheeks were flushed too; he'd 
+just undone a couple of buttons on his shirt.
+   An unreal silence fell in the room, broken only by 
+the faint hum of cooling fans. Prometheus seemed 
+stuck: even the stream of code flooding the main 
+screen had stopped.
+   "He must be in a loop..." Evans muttered, exhaling.
+   Slowly, though, they both noticed that the hologram 
+on the floor was beginning to take on a new form. The 
+machine was clearly working-but it was allocating all 
+resources to the holographic visualization. Another 
+out-of-pattern behavior, John noted. On the screen, 
+finally unstuck, a few short text lines appeared:
 
 Opportunity ≠ Tragedy
 Open == Witness
@@ -160,12 +429,35 @@ One → All
 Evolution
 … … [/end] [/reboot]
 
-Then the animated image generated fully, extended format, maximum resolution.
-It showed a precise, highly detailed representation of the solar system. Near Neptune a dark spiral was visible, with silvery reflections, slowly rotating on itself.
-Everything else in the hologram was still. Earth was rendered realistically, but stitched through with a lattice of red veins. Between planets, thin lines were visible, with tiny captions: long mathematical formulas and words in microscopic letters, maybe Latin.
-Wei and John found the simulation fascinating and evocative. At the same time, they agreed that Prometheus’s strange response had all the air of a hallucination.
-“I’m afraid we’re nowhere, Wei. I think he’s…” John murmured, sighing.
-“At first glance, yes. But I don’t think we should take anything for granted. There’s something here. I can’t tell you what, but I’m ready to bet it’s not all garbage. Can we save the last outputs and a capture of the hologram, to look at later?”
-Wei had the distinct feeling that John was playing a part that wasn’t his. She couldn’t believe he was still totally skeptical. His posture, she thought, is too defensive. She was certain that if he wanted to, he could let himself go. Deep down she held a certainty: he felt it too, but it scared him.
-Evans had already completed the saves. They stood up together, instinctively facing each other.
-The understanding came like a flash in the sky before an epochal storm.
+ Then the animated image generated fully, extended 
+format, maximum resolution.
+   It showed a precise, highly detailed representation 
+of the solar system. Near Neptune a dark spiral was 
+visible, with silvery reflections, slowly rotating on 
+itself.
+   Everything else in the hologram was still. Earth 
+was rendered realistically, but stitched through with a 
+lattice of red veins. Between planets, thin lines were 
+visible, with tiny captions: long mathematical formulas 
+and words in microscopic letters, maybe Latin.
+   Wei and John found the simulation fascinating and 
+evocative. At the same time, they agreed that 
+Prometheus's strange response had all the air of a 
+hallucination.
+   "I'm afraid we're nowhere, Wei. I think he's..." John 
+murmured, sighing.
+   "At first glance, yes. But I don't think we should 
+take anything for granted. There's something here. I 
+can't tell you what, but I'm ready to bet it's not all 
+garbage. Can we save the last outputs and a capture of 
+the hologram, to look at later?"
+   Wei had the distinct feeling that John was playing a 
+part that wasn't his. She couldn't believe he was still 
+totally skeptical. His posture, she thought, is too 
+defensive. She was certain that if he wanted to, he 
+could let himself go. Deep down she held a certainty: 
+he felt it too, but it scared him.
+   Evans had already completed the saves. They stood 
+up together, instinctively facing each other.
+   The understanding came like a flash in the sky 
+before an epochal storm. 
