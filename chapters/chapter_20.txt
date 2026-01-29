@@ -1,172 +1,389 @@
 #20.Far above the world
 
 
-* * *
-
+ * * *
+   
 Wei
-
-Day 26. Communications require four hours of latency to establish a connection from scratch. For each real-time call we have twelve minutes and thirty-eight seconds; then the entanglement breaks.
-Once past Saturn, everything changes: outside, black turns to ink. There’s a different sense of floating. The microgravity inside the craft is always the same—it’s not that. It’s something else. It’s the Outer Sea, the feeling of skimming the edge of what is known.
-A few hours ago Rajan asked Thiago whether there was any medication to dull this particular sensation. He answered with a shrug and a smile.
-“Did you take your protein pills this morning? Relax, you’ll be fine. It’s a peculiar feeling, and if you think about it, it’s not bad. It’s not unpleasant.”
-As if here there really were a day and a night. In his way of seeing things, everything flows; it’s ordinary, it’s normal. Thiago Antunes isn’t just the ship’s doctor—he’s our point of reference when we feel lost, strange, confused. It’s happened many times. He’s a born normalizer: that tone of voice, that smile, radiate calm.
-
-From the very first hours after launch, we started calling this ship “the Can.” Thiago, on the other hand, moves around as if we were in a hotel, enjoying a vacation together. He helps enormously—truly.
-Four more minutes, then the call activates. We’re ready. We can’t wait to talk to someone.
-All five of us crowd into the screen area; the field of view is limited. Liliya is behind me, her feet slightly lifted off the floor. To do that, all she has to do is rest her slender hands gently on my shoulders. It feels good—it’s a caress.
-Xavier is kneeling in front of us, clearly on edge. Adjusting the collar of his suit, he speaks almost under his breath, excited.
-“In half an hour we start braking—this is the last call of the journey, then who knows!”
-“Come on, relax, everything’s running perfectly—it’s clockwork. The Chinese lasers in Saturn orbit are on and perfectly aligned with the mirrors. I tested them this morning!” Rajan replies, sitting down beside him and anchoring himself to a handle.*
-
-Here we are. We look like a group of kids posing for the last-day-of-school photo.
-
-
-MCC–Houston, Building 30, Johnson Space Center, 1601 NASA Parkway, Houston, TX — October 25, 2052
+   
+   Day 26. Communications require four hours of 
+latency to establish a connection from scratch. For 
+each real-time call we have twelve minutes and thirty-
+eight seconds; then the entanglement breaks.
+   Once past Saturn, everything changes: outside, 
+black turns to ink. There's a different sense of floating. 
+The microgravity inside the craft is always the same-
+it's not that. It's something else. It's the Outer Sea, the 
+feeling of skimming the edge of what is known.
+   A few hours ago Rajan asked Thiago whether there 
+was any medication to dull this particular sensation. 
+He answered with a shrug and a smile.
+   "Did you take your protein pills this morning? 
+Relax, you'll be fine. It's a peculiar feeling, and if you 
+think about it, it's not bad. It's not unpleasant."
+   As if here there really were a day and a night. In his 
+way of seeing things, everything flows; it's ordinary, 
+it's normal. Thiago Antunes isn't just the ship's 
+doctor-he's our point of reference when we feel lost, 
+strange, confused. It's happened many times. He's a 
+born normalizer: that tone of voice, that smile, radiate 
+calm.
+   
+   From the very first hours after launch, we started 
+calling this ship "the Can." Thiago, on the other hand, 
+moves around as if we were in a hotel, enjoying a 
+vacation together. He helps enormously-truly.
+   Four more minutes, then the call activates. We're 
+ready. We can't wait to talk to someone.
+   All five of us crowd into the screen area; the field of 
+view is limited. Liliya is behind me, her feet slightly 
+lifted off the floor. To do that, all she has to do is rest 
+her slender hands gently on my shoulders. It feels 
+good-it's a caress.
+   Xavier is kneeling in front of us, clearly on edge. 
+Adjusting the collar of his suit, he speaks almost under 
+his breath, excited.
+   "In half an hour we start braking-this is the last 
+call of the journey, then who knows!"
+   "Come on, relax, everything's running perfectly-it's 
+clockwork. The Chinese lasers in Saturn orbit are on 
+and perfectly aligned with the mirrors. I tested them 
+this morning!" Rajan replies, sitting down beside him 
+and anchoring himself to a handle.*
+   
+   Here we are. We look like a group of kids posing for 
+the last-day-of-school photo.
+    
+  
+MCC-Houston, Building 30, Johnson Space Center, 
+1601 NASA Parkway, Houston, TX - October 25, 2052
 
 Ground Control to Commander Lin Wei.
 Ground Control to Commander Lin Wei.
 
 -------- CALL ACTIVE --------
 
-“Houston Ground Control here. Do you see us? Do you read us clearly? Please respond affermative, or report any issues.”
-
-On the small HD screen facing the astronauts, almost as if by magic, the figure of Director Elena Vasquez appeared. Her tone was flat, impersonal. Everything was proceeding exactly as planned during the connection test phase. Wei replied at once, far less formally.
-
-“Affirmative, Elena. Connection quality is excellent. You can’t imagine how good it feels to see friendly faces speaking to us directly from the Blue Planet.”
-
-“Excellent, Cathy. We’re very happy to see you too, as you approach Neptune, the Blue Planet! How are things going? First, please give us a technical status update. And then—just as important—tell us how you’re doing.”
-
-“Elena, you’re the only one who still calls me Cathy,” Wei replied, laughing openly.
-
-“Sorry, Wei. I always thought that name suited you. Anyway—everything all right up there? Let’s run the briefing. Please bear with me, call time is limited.”
-
-“Cathy wasn’t so bad, actually,” Wei went on, flashing a bright, steady smile, not the least bit embarrassed. “In any case, here’s the situation: we haven’t eaten real food for two days, but overall we’re all doing fine. And I can tell you we’re definitely ready and confident for the braking maneuver. As for the rest—the technical details—it’s probably best to hand it over to Rajan…”
-
-Rajan Malik needed no further prompting. Before speaking, he shifted his body slightly—still compressed within the group—trying to get better framed by the camera.
-
-“Greetings to you, Ground Control! From my end, I can report that onboard systems are showing an extraordinary level of coherence. Not a single parameter is out of place. Everything is perfectly aligned. I’m honestly amazed by such precision after such a long and demanding journey. Our tin can is in great shape!” the flight engineer concluded, beaming with enthusiasm as he exchanged a knowing glance with his crewmates.
-
-“Very good, Malik. Keep a close eye on propulsion when we activate the towing lasers. There could be some instability,” Vasquez instructed, her expression briefly tightening.
-
-Then she changed her demeanor entirely: on the screen she spread her arms wide, her face relaxed and smiling.
-The astronauts noticed the frame widening. Wei visibly jolted, then quickly composed herself, adjusting the zipper of her suit and running a hand through her hair. The simultaneous link with the Chinese control center always stirred strong emotions in her. On the screen, the faces of her former colleagues were beginning to appear, connected from the CNSA operations room in Beijing.
-
-The first to speak was Zhang Mei, shown in close-up. She looked serene, at ease, surrounded by holographic and traditional monitors.
-
-“Wei, it is an honor to be at your side again,” she began, just as the audio line grew slightly unstable. Mei paid it no mind and continued. “Even if our bodies are millions of kilometers apart, our souls are right there with you, at every moment,” she concluded, joining her hands in a gesture of prayer.
-
-Immediately afterward, the small forest of tousled black hair belonging to Yuhze popped into view.
-
-“Doctor, welcome! The lasers are ready. Countdown is already underway. Please forgive me—I’m trembling with emotion. Don’t misunderstand me: inside, it’s all very good vibrations… We’re making history! Everything is going perfectly. I only regret that Xu Ming isn’t here with us. As you know, he’s taken a break…”
-
-Wei interrupted him gently, her voice calm and warm.
-“Tell Xu that I love him. He knows—but I want him to hear it anyway.”
-
-The feed abruptly switched back to Houston. The entire control room, shown in a wide shot, appeared composed and silent. Wei recognized several American colleagues with whom she had formed friendships, who now seemed like distant relatives she hadn’t seen in years. Less than a month had passed. From her vantage point, it felt like a lifetime.
-
-“Very well,” Vasquez announced. “On behalf of everyone, I thank our Chinese colleagues: thanks to the lasers, we shortened the journey by a full five days and achieved a safer braking procedure. All systems are now nominal,” she continued, “and we can proceed with the final countdown for braking. General Thorne, would you like to announce the final fifty seconds?”
-
-The General stepped forward from the back of the room, upright yet smiling, almost jovial. Elena widened her eyes, genuinely surprised: she had just glimpsed an unexpected softness in his manner. The central screen in Houston’s control room showed the astronauts moving slowly and in unison, each taking their place in the designated seats and fastening their harnesses.
-
-“One hundred seconds to braking!” Thorne declared, displaying a broad smile.
-“General, Elena—one last thing, please: say hello to John for me, when you see him. Tell him I carry him in my heart.”
-
-Lin Wei’s thin voice reached Earth like a distant echo. The urgency of the moment left no room for a reply. The seconds raced by, as if running.
-
-50–49–48… 20–19–18… 10–9–8–7… 4–3–2…
-
+   "Houston Ground Control here. Do you see us? Do 
+you read us clearly? Please respond affermative, or 
+report any issues."
+   
+   On the small HD screen facing the astronauts, 
+almost as if by magic, the figure of Director Elena 
+Vasquez appeared. Her tone was flat, impersonal. 
+Everything was proceeding exactly as planned during 
+the connection test phase. Wei replied at once, far less 
+formally.
+   
+   "Affirmative, Elena. Connection quality is excellent. 
+You can't imagine how good it feels to see friendly 
+faces speaking to us directly from the Blue Planet."
+   
+   "Excellent, Cathy. We're very happy to see you too, 
+as you approach Neptune, the Blue Planet! How are 
+things going? First, please give us a technical status 
+update. And then-just as important-tell us how 
+you're doing."
+   
+   "Elena, you're the only one who still calls me 
+Cathy," Wei replied, laughing openly.
+   
+   "Sorry, Wei. I always thought that name suited you. 
+Anyway-everything all right up there? Let's run the 
+briefing. Please bear with me, call time is limited."
+   
+   "Cathy wasn't so bad, actually," Wei went on, 
+flashing a bright, steady smile, not the least bit 
+embarrassed. "In any case, here's the situation: we 
+haven't eaten real food for two days, but overall we're 
+all doing fine. And I can tell you we're definitely ready 
+and confident for the braking maneuver. As for the 
+rest-the technical details-it's probably best to hand 
+it over to Rajan..."
+   
+   Rajan Malik needed no further prompting. Before 
+speaking, he shifted his body slightly-still 
+compressed within the group-trying to get better 
+framed by the camera.
+   
+   "Greetings to you, Ground Control! From my end, I 
+can report that onboard systems are showing an 
+extraordinary level of coherence. Not a single 
+parameter is out of place. Everything is perfectly 
+aligned. I'm honestly amazed by such precision after 
+such a long and demanding journey. Our tin can is in 
+great shape!" the flight engineer concluded, beaming 
+with enthusiasm as he exchanged a knowing glance 
+with his crewmates.
+   
+   "Very good, Malik. Keep a close eye on propulsion 
+when we activate the towing lasers. There could be 
+some instability," Vasquez instructed, her expression 
+briefly tightening.
+   
+   Then she changed her demeanor entirely: on the 
+screen she spread her arms wide, her face relaxed and 
+smiling.
+   The astronauts noticed the frame widening. Wei 
+visibly jolted, then quickly composed herself, adjusting 
+the zipper of her suit and running a hand through her 
+hair. The simultaneous link with the Chinese control 
+center always stirred strong emotions in her. On the 
+screen, the faces of her former colleagues were 
+beginning to appear, connected from the CNSA 
+operations room in Beijing.
+   
+   The first to speak was Zhang Mei, shown in close-
+up. She looked serene, at ease, surrounded by 
+holographic and traditional monitors.
+   
+   "Wei, it is an honor to be at your side again," she 
+began, just as the audio line grew slightly unstable. 
+Mei paid it no mind and continued. "Even if our bodies 
+are millions of kilometers apart, our souls are right 
+there with you, at every moment," she concluded, 
+joining her hands in a gesture of prayer.
+   
+   Immediately afterward, the small forest of tousled 
+black hair belonging to Yuhze popped into view.
+   
+   "Doctor, welcome! The lasers are ready. Countdown 
+is already underway. Please forgive me-I'm trembling 
+with emotion. Don't misunderstand me: inside, it's all 
+very good vibrations... We're making history! 
+Everything is going perfectly. I only regret that Xu 
+Ming isn't here with us. As you know, he's taken a 
+break..."
+   
+   Wei interrupted him gently, her voice calm and 
+warm.
+   "Tell Xu that I love him. He knows-but I want him 
+to hear it anyway."
+   
+   The feed abruptly switched back to Houston. The 
+entire control room, shown in a wide shot, appeared 
+composed and silent. Wei recognized several American 
+colleagues with whom she had formed friendships, 
+who now seemed like distant relatives she hadn't seen 
+in years. Less than a month had passed. From her 
+vantage point, it felt like a lifetime.
+   
+   "Very well," Vasquez announced. "On behalf of 
+everyone, I thank our Chinese colleagues: thanks to 
+the lasers, we shortened the journey by a full five days 
+and achieved a safer braking procedure. All systems 
+are now nominal," she continued, "and we can proceed 
+with the final countdown for braking. General Thorne, 
+would you like to announce the final fifty seconds?"
+   
+   The General stepped forward from the back of the 
+room, upright yet smiling, almost jovial. Elena 
+widened her eyes, genuinely surprised: she had just 
+glimpsed an unexpected softness in his manner. The 
+central screen in Houston's control room showed the 
+astronauts moving slowly and in unison, each taking 
+their place in the designated seats and fastening their 
+harnesses.
+   
+   "One hundred seconds to braking!" Thorne declared, 
+displaying a broad smile.
+   "General, Elena-one last thing, please: say hello to 
+John for me, when you see him. Tell him I carry him in 
+my heart."
+   
+   Lin Wei's thin voice reached Earth like a distant 
+echo. The urgency of the moment left no room for a 
+reply. The seconds raced by, as if running.
+   
+   50-49-48... 20-19-18... 10-9-8-7... 4-3-2...
+   
 
 ----------- CALL TERMINATED --------
 
 [BRAKING PROCEDURE IN PROGRESS]
 [SECONDARY SYSTEMS ON HOLD]
 
-[PLEASE WAIT FOR MANEUVER COMPLETION…]
-
-
+[PLEASE WAIT FOR MANEUVER COMPLETION...]
+   
+   
 * * *
+   
+Brahic Arcs, Égalité Sector I-II - Adams Ring, 
+Neptune Orbit, Eastern Quadrant of Solar Space
+   
+   The reactor entering standby is like a click inside 
+the brain. Cotton in the ears, vibrations in the chest 
+unlike anything ever felt. The whole sky is a pitch-
+black blanket, studded with stars like faintly glowing 
+pins. The Milky Way is there, straight ahead; it shines 
+dimly, evanescent, like frost on moonless nights. To 
+the right, on the other side, there is Neptune. It 
+appears as a semicircle, cobalt blue diluted into mist. 
+Half of it can be seen; the rest can only be imagined.
+   There is an unnatural silence, not born of the 
+absence of sound. It permeates everything; it is the 
+essential. Opaque streaks, faint arches, pale and 
+evanescent. As breath is finally released, the strap 
+across the chest tightens, oppressive. This is arrival. 
+This is the dead point, the balance of energies, 
+equivalent to one another. Like poles repelling, 
+opposite poles attracting. Human eyes meeting, tight 
+lips that find no words. This place, with its scant 
+movements, leaves everything else behind. It says 
+elsewhere. It is something other.
+   
+   The harnesses open-no click, no sound. They drift 
+slowly, stomach and lungs pressed up into the throat. 
+Few gestures, spare and measured. The Tin Can is 
+steady inside, locked in position, at the exact degree. 
+Truly. It worked.
+   
+   It is Xavier who breaks the ice.
+   He gestures, trying to speak. The silence devours 
+words, like a wolf in the forest swallowing them whole. 
+He hooks onto a handhold, then strains, and succeeds.
+   "We're all safe and sound, thank God. What a sight, 
+everyone..."
+   His voice cuts through the void and does not echo. 
+It becomes music, it tunes itself. All safe. Alive. And 
+happy.
+   "It's the achievement of a lifetime..." Liliya says 
+softly.
+   "This is the most important moment-are we 
+ready?" Thiago Antunes echoes.
+   "We're ready. A sip of water. Just one sip, for those 
+who want it-no more. Suit up."
+   
+   Wei's order strikes them all like lightning on a 
+clear day. Her voice is modulated; her body, floating, 
+does not move. She has noticed their astonished looks.
+   
+   "It's Qigong. Nothing special. Relax."
+   
+   Then she grips, lowers herself to the floor. After so 
+much training, she knows the suit well. Rajan is 
+already ready too, everything prepared. The others 
+glide in, each to their locker with their name. Full suit, 
+helmet, gloves, modular life-pack. Precise, knowing 
+gestures. Everything must fit. Every detail double-
+checked. Check and check again.
+   
+   On the pressure-chamber door screen, two names 
+already stand out:
+   
+   1. Liliya Koroleva
+   2. Rajan Malik
+   
+   Liliya is the most experienced astronaut; her 
+record includes about ten spacewalks.
+   Rajan is the flight engineer; he must be ready at the 
+controls as soon as possible, for any contingency.
+   Five ready. Two go out.
+   
+   The screen on the door is now full. It shows 
+everything-that thing is right there, in front of them. 
+Wonder. All around, the black sways. At the very 
+center, a little light, evanescent. 
+   It is a bubble; it is a stone in a pond of infinity. 
+There is no way to understand it-but it can be felt. 
+Very strongly. In the heart. Overwhelming.
+   The two move forward. The umbilical is already 
+secured, safety hook engaged, controlled by the ship. 
+With a breath, the handle turns slowly on itself.
+   
+   "Stay calm. Don't force it," Wei says, in a low voice.
+   
+   She moves her arm, opens her hand. It is the 
+command: outer hatch open. There, in the void, there 
+is an attractive force. Instruments detect it clearly-
+very slight, constant. It's correct. All anticipated. Two 
+minutes. They're inside.
+   
+   "Earth-standard parameters! Earth-standard 
+parameters! Confirmed by the wrist unit-we're 
+home... on Neptune!"
+   
+   "It's magnificent! Truly magnificent!"
+   
+   Rajan's and Liliya's voices overlap, metallic, 
+bouncing back into the ship through the transmitter. 
+The euphoria is palpable; joy rises in the body, runs 
+beneath the skin.
+   Wei is ready. Helmet, suit, activations. On the 
+door, the other names:
+   
+   3. Commander Lin Wei
+   4. Xavier Lemaire
+   5. Thiago Antunes
+   
+   As their colleagues return, it is her moment. At 
+last.
+   
+   "Come on. Let's go."
+   
+   Only two sentences. She unreels the umbilical, 
+leaps out into the rarefied mist, arms open, head high, 
+legs together and fully extended. She heads straight 
+for the center, into the bubble, with the others. Xavier 
+glides beside her, speaking into the transmitter.
+   
+   "You look like you were born to fly..." he whispers 
+gently.
+   
+   Thiago is behind, maneuvering with care. Now-the 
+point. They are at the center. The third is arriving too. 
+The spectacle is disorienting. Everything is still, suit 
+thrusters almost off. Boots point downward, over the 
+black. There is nothing-and yet it holds. Earth 
+gravity. Truly there.
+   Inside, a spiral of energy, a pulse of power. What is 
+outside is also inside: in the veins, along the nerves, 
+through the flesh, in the brain. All is one, and one is 
+nothing. A sensation never felt before-either 
+meaningless, or too full of meaning.
+   On their wrist units, all data appears at once: 
+perfect. It is summer in a mountain town, springtime 
+in San Diego or on the Côte d'Azur. A sense of 
+complete well-being.
+   In the heart there is nothing-and therefore 
+everything.
+   
+   At a signal from Xavier, who is crying, Thiago says 
+calmly:
+   "This place is endless wonder. But it's time to go 
+back."
+   All eyes turn to Lin Wei, who is slightly ahead, 
+deeper in. She turns toward the others, glancing also 
+at the ship. She stands with her feet firmly planted on 
+a nonexistent base. They signal to her, flashing lights 
+with the LEDs in their suits.
 
-Brahic Arcs, Égalité Sector I–II — Adams Ring, Neptune Orbit, Eastern Quadrant of Solar Space
-
-The reactor entering standby is like a click inside the brain. Cotton in the ears, vibrations in the chest unlike anything ever felt. The whole sky is a pitch-black blanket, studded with stars like faintly glowing pins. The Milky Way is there, straight ahead; it shines dimly, evanescent, like frost on moonless nights. To the right, on the other side, there is Neptune. It appears as a semicircle, cobalt blue diluted into mist. Half of it can be seen; the rest can only be imagined.
-There is an unnatural silence, not born of the absence of sound. It permeates everything; it is the essential. Opaque streaks, faint arches, pale and evanescent. As breath is finally released, the strap across the chest tightens, oppressive. This is arrival. This is the dead point, the balance of energies, equivalent to one another. Like poles repelling, opposite poles attracting. Human eyes meeting, tight lips that find no words. This place, with its scant movements, leaves everything else behind. It says elsewhere. It is something other.
-
-The harnesses open—no click, no sound. They drift slowly, stomach and lungs pressed up into the throat. Few gestures, spare and measured. The Tin Can is steady inside, locked in position, at the exact degree. Truly. It worked.
-
-It is Xavier who breaks the ice.
-He gestures, trying to speak. The silence devours words, like a wolf in the forest swallowing them whole. He hooks onto a handhold, then strains, and succeeds.
-“We’re all safe and sound, thank God. What a sight, everyone…”
-His voice cuts through the void and does not echo. It becomes music, it tunes itself. All safe. Alive. And happy.
-“It’s the achievement of a lifetime…” Liliya says softly.
-“This is the most important moment—are we ready?” Thiago Antunes echoes.
-“We’re ready. A sip of water. Just one sip, for those who want it—no more. Suit up.”
-
-Wei’s order strikes them all like lightning on a clear day. Her voice is modulated; her body, floating, does not move. She has noticed their astonished looks.
-
-“It’s Qigong. Nothing special. Relax.”
-
-Then she grips, lowers herself to the floor. After so much training, she knows the suit well. Rajan is already ready too, everything prepared. The others glide in, each to their locker with their name. Full suit, helmet, gloves, modular life-pack. Precise, knowing gestures. Everything must fit. Every detail double-checked. Check and check again.
-
-On the pressure-chamber door screen, two names already stand out:
-
-1. Liliya Koroleva
-2. Rajan Malik
-
-Liliya is the most experienced astronaut; her record includes about ten spacewalks.
-Rajan is the flight engineer; he must be ready at the controls as soon as possible, for any contingency.
-Five ready. Two go out.
-
-The screen on the door is now full. It shows everything—that thing is right there, in front of them. Wonder. All around, the black sways. At the very center, a little light, evanescent. 
-It is a bubble; it is a stone in a pond of infinity. There is no way to understand it—but it can be felt. Very strongly. In the heart. Overwhelming.
-The two move forward. The umbilical is already secured, safety hook engaged, controlled by the ship. With a breath, the handle turns slowly on itself.
-
-“Stay calm. Don’t force it,” Wei says, in a low voice.
-
-She moves her arm, opens her hand. It is the command: outer hatch open. There, in the void, there is an attractive force. Instruments detect it clearly—very slight, constant. It’s correct. All anticipated. Two minutes. They’re inside.
-
-“Earth-standard parameters! Earth-standard parameters! Confirmed by the wrist unit—we’re home… on Neptune!”
-
-“It’s magnificent! Truly magnificent!”
-
-Rajan’s and Liliya’s voices overlap, metallic, bouncing back into the ship through the transmitter. The euphoria is palpable; joy rises in the body, runs beneath the skin.
-Wei is ready. Helmet, suit, activations. On the door, the other names:
-
-3. Commander Lin Wei
-4. Xavier Lemaire
-5. Thiago Antunes
-
-As their colleagues return, it is her moment. At last.
-
-“Come on. Let’s go.”
-
-Only two sentences. She unreels the umbilical, leaps out into the rarefied mist, arms open, head high, legs together and fully extended. She heads straight for the center, into the bubble, with the others. Xavier glides beside her, speaking into the transmitter.
-
-“You look like you were born to fly…” he whispers gently.
-
-Thiago is behind, maneuvering with care. Now—the point. They are at the center. The third is arriving too. The spectacle is disorienting. Everything is still, suit thrusters almost off. Boots point downward, over the black. There is nothing—and yet it holds. Earth gravity. Truly there.
-Inside, a spiral of energy, a pulse of power. What is outside is also inside: in the veins, along the nerves, through the flesh, in the brain. All is one, and one is nothing. A sensation never felt before—either meaningless, or too full of meaning.
-On their wrist units, all data appears at once: perfect. It is summer in a mountain town, springtime in San Diego or on the Côte d’Azur. A sense of complete well-being.
-In the heart there is nothing—and therefore everything.
-
-At a signal from Xavier, who is crying, Thiago says calmly:
-“This place is endless wonder. But it’s time to go back.”
-All eyes turn to Lin Wei, who is slightly ahead, deeper in. She turns toward the others, glancing also at the ship. She stands with her feet firmly planted on a nonexistent base. They signal to her, flashing lights with the LEDs in their suits.
-
-
-
-She watches them, moves an arm slowly.
-Then she curls inward, gathered.
-She brings a gloved hand under the helmet.
-She disengages it gently, pulls it free.
-Her cascade of hair is like a wave: 
-it spreads into the void, a symphony.
-She detaches the cable, slips free with grace.
-
-Her companions are stunned, turned to stone. Shining eyes, breath caught. How did she do it? Safeties bypassed without effort—there is no explanation. On the ship, the emergency light comes on.
-This alarm calls Earth. There is no guarantee it will answer. Xavier and Thiago move back, anchored to their cables.
-Wei is there, a little farther on, her hair loose. She wears a disarming smile.
-On Xavier’s wrist unit, a new datum appears: gravity changing direction, a force pointing inward.
-They counter it with their cables reeling them back to the ship—easily, without strain. But Lin Wei drifts away, ever deeper inside.
-They are almost at the hatch when they see a light, right at the center. It is not a flash; it is warm light, like a candle burning down its last wax. A glow a little brighter—then it goes out.
-
-From Earth, did they see it? Who can say. But it was certainly felt. Not with the senses, but within the soul. Inside the heart.
+   She watches them, moves an arm slowly.
+   Then she curls inward, gathered.
+   She brings a gloved hand under the helmet.
+   She disengages it gently, pulls it free.
+   Her cascade of hair is like a wave: 
+   it spreads into the void, a symphony.
+   She detaches the cable, slips free with grace.
+   
+   Her companions are stunned, turned to stone. 
+Shining eyes, breath caught. How did she do it? 
+Safeties bypassed without effort-there is no 
+explanation. On the ship, the emergency light comes 
+on.
+   This alarm calls Earth. There is no guarantee it 
+will answer. Xavier and Thiago move back, anchored to 
+their cables.
+   Wei is there, a little farther on, her hair loose. She 
+wears a disarming smile.
+   On Xavier's wrist unit, a new datum appears: 
+gravity changing direction, a force pointing inward.
+   They counter it with their cables reeling them back 
+to the ship-easily, without strain. But Lin Wei drifts 
+away, ever deeper inside.
+   They are almost at the hatch when they see a light, 
+right at the center. It is not a flash; it is warm light, 
+like a candle burning down its last wax. A glow a little 
+brighter-then it goes out.
+   
+   From Earth, did they see it? Who can say. But it 
+was certainly felt. Not with the senses, but within the 
+soul. Inside the heart.
