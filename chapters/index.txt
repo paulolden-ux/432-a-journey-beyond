@@ -115,3 +115,4 @@ Files in: /supplementary/
 Manifests
 - 432_manifest.json (root directory - complete reading order)
 - chapters/manifest.json (chapter directory - index with titles)
+
