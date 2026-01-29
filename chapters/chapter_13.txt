@@ -1,87 +1,322 @@
 #13.Let Us Touch the Sky
 
 
-Astrophysics Data Analysis Lab (ADAL), Kennedy Space Center, Florida — October 5, 2049, 7:55 a.m.
-
-“Cathy! Good morning—glad you made it. We've been waiting for you!”
-“Morning, Elena. Am I late?”
-“Not at all. We're early because, as you know, today is the big day...”
-“Yeah. I can't wait. Where are we, then? Have they opened it?”
-For the first time, being called “Cathy” didn't hit her in any particular way. She was starting to feel it as something natural. Elena had been direct, completely spontaneous. Being welcomed with that kind of ease and familiarity genuinely pleased her. That morning the Astrodata Lab was buzzing.
-“Thorne kept his word—he really did it. The pointing has been active for three days now. In a few minutes they'll give us access,” Vasquez announced to the colleagues, visibly impatient.
-The Astrodata Lab was a medium-sized room, with only a few seated stations and several raised work surfaces, like an architect's table. Classic monitors and holographic displays alternated everywhere.
-Along the windowed side there were a few potted tropical plants and a line of small, tucked-away tables for breaks.
-There were about ten people in the room. Standing in front of a 3D visor-monitor, Cathy immediately recognized the red hair of Dr. Liam O'Connor.
-He was the first to speak.
-“Here we go. Data's starting to come in. It's all coming at once—they aimed everything they could. This is fantastic. This might really be the time we finally understand something!” Liam exclaimed, cheerful.
-A moment later Amelia Hayes echoed him, perched on the edge of her chair at one of the fixed stations, eyes glued to a hologram:
-“It's coming, it's coming! There's so much—Neptune has never been scanned this well. Look here: magnetic, radio, gravitational. We've got everything, all at once. To speed up a first interpretation I could generate a simplified map with the A.I. system...”
-Elena Vasquez cut her off with a gesture of her right hand. Her gaze had turned severe. Everything in her posture conveyed zero tolerance.
-“No. We're not going to rush. This isn't how we work, and we certainly won't do it this time. This situation is too important and too delicate.”
-Hayes ran both hands through her hair. Then she placed them on the desk again, exhaling sharply.
-“I understand your impatience, Amelia,” Vasquez continued, “but we need to go step by step. And as for A.I.—Evans will be here soon. We'll leave that part to him. We're doing this the old-fashioned way: we split tasks, we analyze everything in detail, with maximum care.”
-Cathy was torn. She felt fully welcomed into the staff, certainly at ease. Even her English felt improved—smoother, more natural. In general, she was ready to contribute, to integrate completely. And yet, in that precise moment, she felt like a fish out of water: she wouldn't have known where to start. The idea of stepping forward intimidated her. Elena, once again, spared her.
-“Come here, Cathy, don't be afraid. You and I will work together. Right now you're not only a scientist like the rest of us—you're also a witness to what happened that fateful day at the probe,” she said, inviting her with broad gestures toward her table.
-Cathy didn't even have time to move closer before the room was distracted by the hiss of the entrance door sliding open. John Evans had just appeared, perfectly on time, accompanied by a young man—probably a colleague.
-Together they were hauling in a bulky cart loaded with assorted equipment of unclear purpose.
-“Folks, keep working. We're setting up camp now, like I warned you,” Evans said, in a voice that was calm enough.
-He'd skipped any formality. He dragged the cart almost absentmindedly, throwing a few words now and then at his companion.
-His eyes darted around the Astrodata Lab, as if searching for a safe harbor.
-He was looking for the right spot to dump his stuff. Vasquez widened her eyes, incredulous.
-“Cathy, believe me, I have no idea what those two think they're doing.”
-“They do look well equipped, though...” Cathy replied, laughing.
-Every time John Evans burst into the center's offices, she couldn't help feeling cheered up. That man's face radiated enthusiasm from every pore. And if at first he'd seemed almost like a caricature, over the days she'd learned him better.
-John was without doubt independent and often eccentric—the kind you rarely saw in China. Here in the U.S., she thought, he probably wasn't all that exceptional: on the street she'd already met quite a few strange types. Still, when it was time to really work, Evans always surprised her in a good way: he could focus absolutely, and he could make himself genuinely useful. His computing skills were startling. What he meant to do that day with all those contraptions, though, remained a mystery.
-“Oh—sorry! I didn't introduce my friend Vikram. He's only here to help me set up. There are a lot of connections and settings to handle. You all just keep doing what you were doing and ignore us. When we're ready, we'll whistle.”
-Evans spoke distractedly, not really addressing anyone. As he said those few words he kept unloading modules and devices along an empty wall.
-Vikram moved fast beside him, powering things up and checking a tablet now and then.
-Elena Vasquez decided she couldn't tolerate not knowing what those two were doing.
-“John. Please. What. The hell. Are. You. Doing. Are you going to tell me, or do I call security?”
-Evans stopped, going still, eyes fixed on the director. Vikram, on the other hand, kept fiddling with the equipment in silence, as if hypnotized.
-“Oh, sorry, Elena. Yesterday I didn't get a chance to explain,” he said, relaxed. “You asked me to organize things so Prometheus could contribute to interpreting the new data, right?”
-As Evans spoke, Cathy watched him closely. The carelessness in his tone didn't feel rude, and certainly not arrogant. Evans, she thought, was simply built that way. A cyclone in benign form. Meanwhile he kept going without hesitation.
-“Thing is, the kid Prometheus is still in beta,” he added, spreading his arms. “So it doesn't run on a cloud you can access from outside. A big part of its work relies on a heavy on-site architecture we've got back at our center. So to make it operate decently from here, we've rigged bypass systems with hardware support. Not the easiest thing to implement, but it works. We tested it hard last night. Ten minutes and we'll be operational,” he concluded, triumphant.
-“Fine, John. Crystal clear. Thanks,” Vasquez replied, clipped. Then she addressed everyone else.
-“Okay. Let's move. O'Connor, you and your group take gravitational. Amelia, you're six: split three on optical and three on radio. When you've got clean, synthesized data, pass it to me. Cathy and I will track the big picture and mark consistencies and inconsistencies. We'll compare everything with what we have—meaning the little that came back from the probe sensors, thanks to Cathy. I'm confident that by tonight the riddle will be a little less mysterious.”
-The room was vibrating. Everyone worked hard, excited like children set in front of tons of candy. On Elena and Cathy's table, three complex interactive holograms were already ready for interpretation and comparison. As the minutes passed, many gaps began to fill in.
-After a long silence, Cathy felt it was time to speak. She did, turning to her director, almost under her breath.
-“Elena, doesn't this seem relevant? The gravitational wave is faint, but it's there. It's coming from that exact point. We can run the numbers, can't we? You'd need an object with a mass comparable to Earth to generate a wave of this magnitude, right? So why is there nothing like that in the optical?”
-“That's a good observation. The gravitational wave is clear, but there's nothing that massive. But look here.”
-A reading from an innovative Japanese telescope showed a ripple in the background noise. A fold in spacetime, maybe, Cathy and Elena hypothesized. Something powerful was there, but it couldn't be a black hole—it wasn't massive enough. Could it be a construct? they wondered.
-There was still a lot of data to analyze. Time flowed as if accelerated. After minutes, hours began to fly. Each of them made small discoveries and launched personal hypotheses. Elena Vasquez gave everyone room: every opinion deserved to be weighed. Cathy grew more and more emotional, now trembling.
-The sound inside her seemed to swell. Not louder, not more insistent—it had simply become bigger. Evans's bright voice reached everyone, sudden.
-“Folks—there's something here!” he said, almost shouting.
-As he worked with his screens and old-style keyboards, he'd gotten seriously fired up.
-He'd just pulled off his inseparable white lab coat, revealing the cotton T-shirt underneath.
-Across his back there was a black line of text that read:
-“Don't be frightened by fear.”
-Cathy, catching it, felt oddly relieved. The power of synthesis, she thought. Evans continued, fully focused, sure of himself.
-“The magnetic wave at 432 hertz. It looks perfect, right? It's always 432, always. It doesn't drift by a millimeter. No doubt about it—every radio telescope confirms it. But there's something. I ran deep analyses aimed at finding discrepancies, even tiny variations. And yes, like I said, it's perfectly sinusoidal. But—careful. That's not all.”
-The room fell silent. A greenish light filled an empty wall on the side opposite Evans's improvised station.
-“I'm pushing out a visual and sonified hologram so you can see it and hear it live. Watch it. Listen to it. It pulses. Frequency doesn't change—but amplitude does. Not much, but it does.”
-The image rose quickly, like a big snake coming out of its hole. The graphic rendering of the wave was mesmerizing: regular coils glowing and sliding like an endless screw. A monotone, dense sound began to fill the air.
-Cyclically the sound vibrated, with an effect similar to an infrasound that could recall what you hear in certain techno-noise tracks.
-Evans cut the theatrical effect short, specifying that the disturbing quality was an artifact of the sonification—his deliberate choice to make the idea felt—and couldn't be considered perfectly realistic.
-Still, he explained, the underlying point was clear: the wave pulsed in amplitude, and it did so irregularly. At that point, he said, they could attempt a decoding of the pulses to see whether they meant something, whether they contained information.
-For Cathy, hearing the sound in that strange way was overwhelming. It felt different from how she felt it inside. And yet it was it, without any doubt. Her colleague Yuzhe had tried sonifying it too, back then, and nothing special had come of it. Evans had done extraordinary work.
-She thought they had finally reached a real step forward. There was finally a chance that this was the right path. She wanted to speak with John in private. She felt that with him she might even be able to confide.
-When the demonstration ended, the room's voice-buzz returned. Elena complimented Evans on the fascinating spectacle, but she also warned him about possible bias.
-“This amplitude variation is perfectly verifiable, even with tools other than the ones you used, John. If we confirm it independently, it's a real novelty. Different matter for your other idea—the one you always repeat—that it could be a wormhole. That will be very hard to confirm, and science runs on evidence, not suppositions,” she concluded, spreading the combined image of the optical observations across the table.
-“Sure, Elena,” Evans replied. “There's a lot to do. On the wormhole, optical neither confirms nor denies, but the weirdness of the gravitational wave helps us. I know two clues don't make proof, but... we can still follow the trail, right?”
-“We'll follow it, of course. We've got a full week before reporting to General Thorne. We keep going. But it's 5:30 p.m. and we haven't even had lunch. What do we want to do, people?”
-The room filled with a low, insistent grumble. In the end it was Amelia Hayes who spoke for everyone.
-“Leaving now would be a shame. We're all dying to keep going. We've got our break room right behind here, don't we? We can eat something fast together—it'll be nice. Then we come back for a bit more work, until our eyes give up. I'd love nothing more.”
-The proposal was met with applause. Ten minutes later the whole staff was seated at the break-room tables; someone was even toasting with the low-alcohol beers from the automated bar. Cathy realized she was sitting right next to John Evans.
-She was sure she'd sat down at random, without checking who was around her. While she tried to eat something vegetarian, choosing among unfamiliar dish names on the menu tablet, Evans started the conversation.
-“So, Cathy—how did it go with the manatees?” he asked.
-“Ah... so far I still haven't managed to hear their call, John. But yesterday I'm pretty sure I saw one arch its back at the surface. I think I still need to get familiar before I can hear them,” she replied, smiling politely.
-“Okay, that's a beautiful approach. Switching topics, light question: is this garbage music they play in restaurants fashionable in China too?”
-“And how would I know? My name is Cathy Lin, I'm of Chinese origin but I was born here, I've always been in America!” she shot back, blushing slightly, grabbing her hair as if she needed to tie it up.
-“Ssssh... you're right. No details. I'll be mute as a fish, it stays between us, don't worry,” he said, looking at her with sweet but extremely suggestive eyes.
-“You were saying you don't like this music, John? I don't like it at all either. I'm into vintage pop—honestly that's basically all I listen to!” Cathy exclaimed, trying to push the identity joke out of the conversation.
-Instead of answering, Evans started doing things on his smart bracelet. He typed at incredible speed, scrolled, popped one virtual projected screen after another. Then finally he looked up, locking eyes with Cathy.
-“You know, Cathy, users aren't supposed to be able to choose the music in the break room,” he said, giving a slight wink with his left eye. “But it's not hard, so I just did it. I also turned the volume up a little. Here—this one felt perfect.”
-An arpeggiated guitar line came through the speakers. Cathy recognized it immediately. It was one of her heart-songs. 
-The screen in front of them, above the counter, confirmed it, showing the title:
-
-[Black Pumas — Touch the Sky]
+Astrophysics Data Analysis Lab (ADAL), Kennedy 
+Space Center, Florida - October 5, 2049, 7:55 a.m.
+   
+   "Cathy! Good morning-glad you made it. We've 
+been waiting for you!"
+   "Morning, Elena. Am I late?"
+   "Not at all. We're early because, as you know, today 
+is the big day..."
+   "Yeah. I can't wait. Where are we, then? Have they 
+opened it?"
+   For the first time, being called "Cathy" didn't hit 
+her in any particular way. She was starting to feel it as 
+something natural. Elena had been direct, completely 
+spontaneous. Being welcomed with that kind of ease 
+and familiarity genuinely pleased her. That morning 
+the Astrodata Lab was buzzing.
+   "Thorne kept his word-he really did it. The 
+pointing has been active for three days now. In a few 
+minutes they'll give us access," Vasquez announced to 
+the colleagues, visibly impatient.
+   The Astrodata Lab was a medium-sized room, with 
+only a few seated stations and several raised work 
+surfaces, like an architect's table. Classic monitors and 
+holographic displays alternated everywhere.
+   Along the windowed side there were a few potted 
+tropical plants and a line of small, tucked-away tables 
+for breaks.
+   There were about ten people in the room. Standing 
+in front of a 3D visor-monitor, Cathy immediately 
+recognized the red hair of Dr. Liam O'Connor.
+   He was the first to speak.
+   "Here we go. Data's starting to come in. It's all 
+coming at once-they aimed everything they could. 
+This is fantastic. This might really be the time we 
+finally understand something!" Liam exclaimed, 
+cheerful.
+   A moment later Amelia Hayes echoed him, perched 
+on the edge of her chair at one of the fixed stations, 
+eyes glued to a hologram:
+   "It's coming, it's coming! There's so much-Neptune 
+has never been scanned this well. Look here: magnetic, 
+radio, gravitational. We've got everything, all at once. 
+To speed up a first interpretation I could generate a 
+simplified map with the A.I. system..."
+   Elena Vasquez cut her off with a gesture of her right 
+hand. Her gaze had turned severe. Everything in her 
+posture conveyed zero tolerance.
+   "No. We're not going to rush. This isn't how we 
+work, and we certainly won't do it this time. This 
+situation is too important and too delicate."
+   Hayes ran both hands through her hair. Then she 
+placed them on the desk again, exhaling sharply.
+   "I understand your impatience, Amelia," Vasquez 
+continued, "but we need to go step by step. And as for 
+A.I.-Evans will be here soon. We'll leave that part to 
+him. We're doing this the old-fashioned way: we split 
+tasks, we analyze everything in detail, with maximum 
+care."
+   Cathy was torn. She felt fully welcomed into the 
+staff, certainly at ease. Even her English felt 
+improved-smoother, more natural. In general, she 
+was ready to contribute, to integrate completely. And 
+yet, in that precise moment, she felt like a fish out of 
+water: she wouldn't have known where to start. The 
+idea of stepping forward intimidated her. Elena, once 
+again, spared her.
+   "Come here, Cathy, don't be afraid. You and I will 
+work together. Right now you're not only a scientist 
+like the rest of us-you're also a witness to what 
+happened that fateful day at the probe," she said, 
+inviting her with broad gestures toward her table.
+   Cathy didn't even have time to move closer before 
+the room was distracted by the hiss of the entrance 
+door sliding open. John Evans had just appeared, 
+perfectly on time, accompanied by a young man-
+probably a colleague.
+   Together they were hauling in a bulky cart loaded 
+with assorted equipment of unclear purpose.
+   "Folks, keep working. We're setting up camp now, 
+like I warned you," Evans said, in a voice that was 
+calm enough.
+   He'd skipped any formality. He dragged the cart 
+almost absentmindedly, throwing a few words now and 
+then at his companion.
+   His eyes darted around the Astrodata Lab, as if 
+searching for a safe harbor.
+   He was looking for the right spot to dump his stuff. 
+Vasquez widened her eyes, incredulous.
+   "Cathy, believe me, I have no idea what those two 
+think they're doing."
+   "They do look well equipped, though..." Cathy 
+replied, laughing.
+   Every time John Evans burst into the center's 
+offices, she couldn't help feeling cheered up. That 
+man's face radiated enthusiasm from every pore. And 
+if at first he'd seemed almost like a caricature, over 
+the days she'd learned him better.
+   John was without doubt independent and often 
+eccentric-the kind you rarely saw in China. Here in 
+the U.S., she thought, he probably wasn't all that 
+exceptional: on the street she'd already met quite a 
+few strange types. Still, when it was time to really 
+work, Evans always surprised her in a good way: he 
+could focus absolutely, and he could make himself 
+genuinely useful. His computing skills were startling. 
+What he meant to do that day with all those 
+contraptions, though, remained a mystery.
+   "Oh-sorry! I didn't introduce my friend Vikram. 
+He's only here to help me set up. There are a lot of 
+connections and settings to handle. You all just keep 
+doing what you were doing and ignore us. When we're 
+ready, we'll whistle."
+   Evans spoke distractedly, not really addressing 
+anyone. As he said those few words he kept unloading 
+modules and devices along an empty wall.
+   Vikram moved fast beside him, powering things up 
+and checking a tablet now and then.
+   Elena Vasquez decided she couldn't tolerate not 
+knowing what those two were doing.
+   "John. Please. What. The hell. Are. You. Doing. Are 
+you going to tell me, or do I call security?"
+   Evans stopped, going still, eyes fixed on the 
+director. Vikram, on the other hand, kept fiddling with 
+the equipment in silence, as if hypnotized.
+   "Oh, sorry, Elena. Yesterday I didn't get a chance to 
+explain," he said, relaxed. "You asked me to organize 
+things so Prometheus could contribute to interpreting 
+the new data, right?"
+   As Evans spoke, Cathy watched him closely. The 
+carelessness in his tone didn't feel rude, and certainly 
+not arrogant. Evans, she thought, was simply built that 
+way. A cyclone in benign form. Meanwhile he kept 
+going without hesitation.
+   "Thing is, the kid Prometheus is still in beta," he 
+added, spreading his arms. "So it doesn't run on a 
+cloud you can access from outside. A big part of its 
+work relies on a heavy on-site architecture we've got 
+back at our center. So to make it operate decently from 
+here, we've rigged bypass systems with hardware 
+support. Not the easiest thing to implement, but it 
+works. We tested it hard last night. Ten minutes and 
+we'll be operational," he concluded, triumphant.
+   "Fine, John. Crystal clear. Thanks," Vasquez 
+replied, clipped. Then she addressed everyone else.
+   "Okay. Let's move. O'Connor, you and your group 
+take gravitational. Amelia, you're six: split three on 
+optical and three on radio. When you've got clean, 
+synthesized data, pass it to me. Cathy and I will track 
+the big picture and mark consistencies and 
+inconsistencies. We'll compare everything with what 
+we have-meaning the little that came back from the 
+probe sensors, thanks to Cathy. I'm confident that by 
+tonight the riddle will be a little less mysterious."
+   The room was vibrating. Everyone worked hard, 
+excited like children set in front of tons of candy. On 
+Elena and Cathy's table, three complex interactive 
+holograms were already ready for interpretation and 
+comparison. As the minutes passed, many gaps began 
+to fill in.
+   After a long silence, Cathy felt it was time to speak. 
+She did, turning to her director, almost under her 
+breath.
+   "Elena, doesn't this seem relevant? The 
+gravitational wave is faint, but it's there. It's coming 
+from that exact point. We can run the numbers, can't 
+we? You'd need an object with a mass comparable to 
+Earth to generate a wave of this magnitude, right? So 
+why is there nothing like that in the optical?"
+   "That's a good observation. The gravitational wave 
+is clear, but there's nothing that massive. But look 
+here."
+   A reading from an innovative Japanese telescope 
+showed a ripple in the background noise. A fold in 
+spacetime, maybe, Cathy and Elena hypothesized. 
+Something powerful was there, but it couldn't be a 
+black hole-it wasn't massive enough. Could it be a 
+construct? they wondered.
+   There was still a lot of data to analyze. Time flowed 
+as if accelerated. After minutes, hours began to fly. 
+Each of them made small discoveries and launched 
+personal hypotheses. Elena Vasquez gave everyone 
+room: every opinion deserved to be weighed. Cathy 
+grew more and more emotional, now trembling.
+   The sound inside her seemed to swell. Not louder, 
+not more insistent-it had simply become bigger. 
+Evans's bright voice reached everyone, sudden.
+   "Folks-there's something here!" he said, almost 
+shouting.
+   As he worked with his screens and old-style 
+keyboards, he'd gotten seriously fired up.
+   He'd just pulled off his inseparable white lab coat, 
+revealing the cotton T-shirt underneath.
+   Across his back there was a black line of text that 
+read:
+   "Don't be frightened by fear."
+   Cathy, catching it, felt oddly relieved. The power of 
+synthesis, she thought. Evans continued, fully focused, 
+sure of himself.
+   "The magnetic wave at 432 hertz. It looks perfect, 
+right? It's always 432, always. It doesn't drift by a 
+millimeter. No doubt about it-every radio telescope 
+confirms it. But there's something. I ran deep analyses 
+aimed at finding discrepancies, even tiny variations. 
+And yes, like I said, it's perfectly sinusoidal. But-
+careful. That's not all."
+   The room fell silent. A greenish light filled an 
+empty wall on the side opposite Evans's improvised 
+station.
+   "I'm pushing out a visual and sonified hologram so 
+you can see it and hear it live. Watch it. Listen to it. It 
+pulses. Frequency doesn't change-but amplitude 
+does. Not much, but it does."
+   The image rose quickly, like a big snake coming out 
+of its hole. The graphic rendering of the wave was 
+mesmerizing: regular coils glowing and sliding like an 
+endless screw. A monotone, dense sound began to fill 
+the air.
+   Cyclically the sound vibrated, with an effect similar 
+to an infrasound that could recall what you hear in 
+certain techno-noise tracks.
+   Evans cut the theatrical effect short, specifying that 
+the disturbing quality was an artifact of the 
+sonification-his deliberate choice to make the idea 
+felt-and couldn't be considered perfectly realistic.
+   Still, he explained, the underlying point was clear: 
+the wave pulsed in amplitude, and it did so 
+irregularly. At that point, he said, they could attempt a 
+decoding of the pulses to see whether they meant 
+something, whether they contained information.
+   For Cathy, hearing the sound in that strange way 
+was overwhelming. It felt different from how she felt it 
+inside. And yet it was it, without any doubt. Her 
+colleague Yuzhe had tried sonifying it too, back then, 
+and nothing special had come of it. Evans had done 
+extraordinary work.
+   She thought they had finally reached a real step 
+forward. There was finally a chance that this was the 
+right path. She wanted to speak with John in private. 
+She felt that with him she might even be able to 
+confide.
+   When the demonstration ended, the room's voice-
+buzz returned. Elena complimented Evans on the 
+fascinating spectacle, but she also warned him about 
+possible bias.
+   "This amplitude variation is perfectly verifiable, 
+even with tools other than the ones you used, John. If 
+we confirm it independently, it's a real novelty. 
+Different matter for your other idea-the one you 
+always repeat-that it could be a wormhole. That will 
+be very hard to confirm, and science runs on evidence, 
+not suppositions," she concluded, spreading the 
+combined image of the optical observations across the 
+table.
+   "Sure, Elena," Evans replied. "There's a lot to do. 
+On the wormhole, optical neither confirms nor denies, 
+but the weirdness of the gravitational wave helps us. I 
+know two clues don't make proof, but... we can still 
+follow the trail, right?"
+   "We'll follow it, of course. We've got a full week 
+before reporting to General Thorne. We keep going. 
+But it's 5:30 p.m. and we haven't even had lunch. What 
+do we want to do, people?"
+   The room filled with a low, insistent grumble. In the 
+end it was Amelia Hayes who spoke for everyone.
+   "Leaving now would be a shame. We're all dying to 
+keep going. We've got our break room right behind 
+here, don't we? We can eat something fast together-
+it'll be nice. Then we come back for a bit more work, 
+until our eyes give up. I'd love nothing more."
+   The proposal was met with applause. Ten minutes 
+later the whole staff was seated at the break-room 
+tables; someone was even toasting with the low-alcohol 
+beers from the automated bar. Cathy realized she was 
+sitting right next to John Evans.
+   She was sure she'd sat down at random, without 
+checking who was around her. While she tried to eat 
+something vegetarian, choosing among unfamiliar dish 
+names on the menu tablet, Evans started the 
+conversation.
+   "So, Cathy-how did it go with the manatees?" he 
+asked.
+   "Ah... so far I still haven't managed to hear their 
+call, John. But yesterday I'm pretty sure I saw one 
+arch its back at the surface. I think I still need to get 
+familiar before I can hear them," she replied, smiling 
+politely.
+   "Okay, that's a beautiful approach. Switching topics, 
+light question: is this garbage music they play in 
+restaurants fashionable in China too?"
+   "And how would I know? My name is Cathy Lin, I'm 
+of Chinese origin but I was born here, I've always been 
+in America!" she shot back, blushing slightly, grabbing 
+her hair as if she needed to tie it up.
+   "Ssssh... you're right. No details. I'll be mute as a 
+fish, it stays between us, don't worry," he said, looking 
+at her with sweet but extremely suggestive eyes.
+   "You were saying you don't like this music, John? I 
+don't like it at all either. I'm into vintage pop-
+honestly that's basically all I listen to!" Cathy 
+exclaimed, trying to push the identity joke out of the 
+conversation.
+   Instead of answering, Evans started doing things on 
+his smart bracelet. He typed at incredible speed, 
+scrolled, popped one virtual projected screen after 
+another. Then finally he looked up, locking eyes with 
+Cathy.
+   "You know, Cathy, users aren't supposed to be able 
+to choose the music in the break room," he said, giving 
+a slight wink with his left eye. "But it's not hard, so I 
+just did it. I also turned the volume up a little. Here-
+this one felt perfect."
+   An arpeggiated guitar line came through the 
+speakers. Cathy recognized it immediately. It was one 
+of her heart-songs. 
+   The screen in front of them, above the counter, 
+confirmed it, showing the title:
+   
+   [Black Pumas - Touch the Sky]
+   
