@@ -173,6 +173,10 @@ If you use this dataset in your research or work, please cite:
   url={https://huggingface.co/datasets/paulolden1/432-a-journey-beyond}
 }
 ```
+## Download & Links
+
+- **📚 Internet Archive pdf**: (coming soon)
+- **🛒 Amazon Kindle**: https://www.amazon.com/dp/B0GK2ZJ439
 
 ## Contact
 
