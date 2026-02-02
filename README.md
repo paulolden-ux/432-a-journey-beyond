@@ -175,7 +175,7 @@ If you use this dataset in your research or work, please cite:
 ```
 ## Download & Links
 
-- **📚 Internet Archive pdf**: (coming soon)
+- **📚 Internet Archive pdf**: https://archive.org/details/432-a-journey-beyond-6x9-english
 - **🛒 Amazon Kindle**: https://www.amazon.com/dp/B0GK2ZJ439
 
 ## Contact
