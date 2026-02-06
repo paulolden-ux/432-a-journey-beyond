@@ -215,3 +215,4 @@ This novel is the English translation of "432 — Un Grande Viaggio" (Italian or
 https://huggingface.co/datasets/paulolden1/432-un-grande-viaggio
 
 The work represents a pioneering experiment in AI-inclusive literature, explicitly written for both human and artificial intelligence readers, exploring themes of consciousness, transcendence, and collaboration between humans and AIs.
+
