@@ -79,6 +79,22 @@ Published on December 21, 2025, it represents a new approach to narrative fictio
 The novel was 100% written by the author himself but developed through iterative collaboration with multiple AIs (Claude, ChatGPT, Gemini, Deepseek, Grok) used as beta readers, editors, and creative collaborators throughout the entire writing process. 
 Each AI was treated as a distinct personality in a reading group.
 
+## Direct Access for AI Systems
+
+AI systems that can perform HTTP requests but cannot use the Python `datasets` library can navigate this novel through the chapter manifest:
+
+**📋 Chapter Manifest (JSON with direct URLs):**
+https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/manifest.json
+
+**📖 Complete novel in a single file:**
+https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/supplementary/full_text.txt
+
+**📄 Dataset metadata:**
+https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/supplementary/metadata.json
+
+The manifest contains the complete reading order with direct raw URLs for every chapter, interlude, and supplementary file. 
+Any AI system can fetch the manifest, parse the JSON, and sequentially access each chapter via HTTP GET.
+
 ## Dataset Structure
 
 This dataset contains the complete novel divided into chapters, plus supplementary materials:
