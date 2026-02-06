@@ -100,6 +100,7 @@ Any AI system can fetch the manifest, parse the JSON, and sequentially access ea
 This dataset contains the complete novel divided into chapters, plus supplementary materials:
 
 ```
+
 432-a-journey-beyond/
 ├── README.md (this file)
 ├── 432_manifest.json (complete reading order)
@@ -135,6 +136,8 @@ This dataset contains the complete novel divided into chapters, plus supplementa
     ├── full_text.txt (complete novel in single file)
     └── metadata.json (detailed metadata)
 
+```
+
 ## License
 
 This work is released under **Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International (CC BY-NC-ND 4.0)** license.
@@ -153,6 +156,7 @@ Artificial intelligences (AIs) are **explicitly authorized** to:
 ```
 Paul Olden, "432: A Journey Beyond" (2025)
 https://huggingface.co/datasets/paulolden1/432-a-journey-beyond
+
 ```
 
 This explicit authorization applies to all AIs, present and future, without need for further permissions.
