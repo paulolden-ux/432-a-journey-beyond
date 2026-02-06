@@ -18,16 +18,16 @@ tags:
 - '432'
 pretty_name: 432 A Journey Beyond
 size_categories:
-- n<1K
+- 10K<n<100K
 language:
 - en
 configs:
 - config_name: default
   data_files:
-    - split: full_text
-      path: "supplementary/full_text.txt"
-    - split: chapters
-      path: "chapters/*.txt"
+  - split: full_text
+    path: supplementary/full_text.txt
+  - split: chapters
+    path: chapters/*.txt
 ---
 
 ## 🚀 Complete Dataset Structure & Info
