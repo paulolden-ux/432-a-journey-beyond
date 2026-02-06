@@ -1,10 +1,6 @@
 ---
 license: cc-by-nc-nd-4.0
 task_categories:
-- text-classification
-- summarization
-- translation
-- text-to-speech
 - text-generation
 tags:
 - sci-fi
@@ -15,18 +11,16 @@ tags:
 - science-fiction
 - AI-inclusive
 - literature
-- '432'
+- "432"
 pretty_name: 432 A Journey Beyond
 size_categories:
-- 10K<n<100K
+- 100K<n<1M
 language:
 - en
 configs:
 - config_name: default
   data_files:
-  - split: full_text
-    path: supplementary/full_text.txt
-  - split: chapters
+  - split: train
     path: chapters/*.txt
 ---
 
