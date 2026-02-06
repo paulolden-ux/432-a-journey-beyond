@@ -1,4 +1,12 @@
 {
+  "dataset_info": {
+    "title": "432: A Journey Beyond",
+    "author": "Paul Olden",
+    "base_url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main",
+    "description": "AI-navigable manifest. Each entry includes a direct raw URL for HTTP fetch access without requiring the HuggingFace datasets library.",
+    "full_text_url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/supplementary/full_text.txt",
+    "metadata_url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/supplementary/metadata.json"
+  },
   "chapters_info": {
     "total_files": 27,
     "chapters": 21,
@@ -10,6 +18,7 @@
     {
       "sequence": 1,
       "filename": "chapter_01.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_01.txt",
       "type": "chapter",
       "number": 1,
       "title": "The Dragon's Journey"
@@ -17,6 +26,7 @@
     {
       "sequence": 2,
       "filename": "chapter_02.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_02.txt",
       "type": "chapter",
       "number": 2,
       "title": "The Yellow Ship"
@@ -24,6 +34,7 @@
     {
       "sequence": 3,
       "filename": "chapter_03.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_03.txt",
       "type": "chapter",
       "number": 3,
       "title": "Everything's a show"
@@ -31,6 +42,7 @@
     {
       "sequence": 4,
       "filename": "chapter_04.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_04.txt",
       "type": "chapter",
       "number": 4,
       "title": "I'll Take a Ride Out in the Country"
@@ -38,6 +50,7 @@
     {
       "sequence": 5,
       "filename": "chapter_05.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_05.txt",
       "type": "chapter",
       "number": 5,
       "title": "You can't hide the sun with your finger"
@@ -45,6 +58,7 @@
     {
       "sequence": 6,
       "filename": "chapter_06.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_06.txt",
       "type": "chapter",
       "number": 6,
       "title": "Freedom Is the Child of Courage"
@@ -52,6 +66,7 @@
     {
       "sequence": 7,
       "filename": "chapter_07.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_07.txt",
       "type": "chapter",
       "number": 7,
       "title": "The Giant's Sleep"
@@ -59,6 +74,7 @@
     {
       "sequence": 8,
       "filename": "chapter_08.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_08.txt",
       "type": "chapter",
       "number": 8,
       "title": "The Pinnacle Level"
@@ -66,6 +82,7 @@
     {
       "sequence": 9,
       "filename": "chapter_09.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_09.txt",
       "type": "chapter",
       "number": 9,
       "title": "A Man in Shadow"
@@ -73,6 +90,7 @@
     {
       "sequence": 10,
       "filename": "chapter_10.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_10.txt",
       "type": "chapter",
       "number": 10,
       "title": "The Doves' Room"
@@ -80,6 +98,7 @@
     {
       "sequence": 11,
       "filename": "chapter_11.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_11.txt",
       "type": "chapter",
       "number": 11,
       "title": "The Orange Hill"
@@ -87,6 +106,7 @@
     {
       "sequence": 12,
       "filename": "interlude_11_12.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/interlude_11_12.txt",
       "type": "interlude",
       "position": "between chapters 11 and 12",
       "title": "Scrolling the socialsphere"
@@ -94,6 +114,7 @@
     {
       "sequence": 13,
       "filename": "chapter_12.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_12.txt",
       "type": "chapter",
       "number": 12,
       "title": "A Sirens' Song"
@@ -101,6 +122,7 @@
     {
       "sequence": 14,
       "filename": "chapter_13.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_13.txt",
       "type": "chapter",
       "number": 13,
       "title": "Let Us Touch the Sky"
@@ -108,6 +130,7 @@
     {
       "sequence": 15,
       "filename": "chapter_14.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_14.txt",
       "type": "chapter",
       "number": 14,
       "title": "Meet My Son"
@@ -115,6 +138,7 @@
     {
       "sequence": 16,
       "filename": "interlude_14_15.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/interlude_14_15.txt",
       "type": "interlude",
       "position": "between chapters 14 and 15",
       "title": "INTERLUDE 14-15"
@@ -122,6 +146,7 @@
     {
       "sequence": 17,
       "filename": "chapter_15.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_15.txt",
       "type": "chapter",
       "number": 15,
       "title": "Like a Rolling Stone"
@@ -129,6 +154,7 @@
     {
       "sequence": 18,
       "filename": "chapter_16.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_16.txt",
       "type": "chapter",
       "number": 16,
       "title": "We Invented a Time Machine"
@@ -136,6 +162,7 @@
     {
       "sequence": 19,
       "filename": "chapter_17.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_17.txt",
       "type": "chapter",
       "number": 17,
       "title": "Love Is The Way"
@@ -143,6 +170,7 @@
     {
       "sequence": 20,
       "filename": "chapter_18.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_18.txt",
       "type": "chapter",
       "number": 18,
       "title": "The Situation Room"
@@ -150,6 +178,7 @@
     {
       "sequence": 21,
       "filename": "interlude_18_19.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/interlude_18_19.txt",
       "type": "interlude",
       "position": "between chapters 18 and 19",
       "title": "INTERLUDE 18-19"
@@ -157,6 +186,7 @@
     {
       "sequence": 22,
       "filename": "chapter_19.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_19.txt",
       "type": "chapter",
       "number": 19,
       "title": "A Light in The Void"
@@ -164,6 +194,7 @@
     {
       "sequence": 23,
       "filename": "chapter_20.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_20.txt",
       "type": "chapter",
       "number": 20,
       "title": "Far above the world"
@@ -171,6 +202,7 @@
     {
       "sequence": 24,
       "filename": "chapter_21.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_21.txt",
       "type": "chapter",
       "number": 21,
       "title": "The Last Day"
@@ -178,18 +210,21 @@
     {
       "sequence": 25,
       "filename": "addendum.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/addendum.txt",
       "type": "addendum",
       "title": "ADDENDUM"
     },
     {
       "sequence": 26,
       "filename": "soundtrack.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/backmatter/soundtrack.txt",
       "type": "supplementary",
       "title": "Playlist"
     },
     {
       "sequence": 27,
       "filename": "acknowledgments.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/backmatter/acknowledgments.txt",
       "type": "supplementary",
       "title": "Acknowledgments"
     }
@@ -217,8 +252,7 @@
       "chapter_19.txt",
       "chapter_20.txt",
       "chapter_21.txt",
-      "addendum.txt",
-      "soundtrack.txt"
+      "addendum.txt"
     ],
     "interludes": [
       "interlude_11_12.txt",
