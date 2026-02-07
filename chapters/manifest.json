@@ -209,8 +209,8 @@
     },
     {
       "sequence": 25,
-      "filename": "addendum.txt",
-      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/addendum.txt",
+      "filename": "Chapter_22_addendum.txt",
+      "url": "https://huggingface.co/datasets/paulolden1/432-a-journey-beyond/raw/main/chapters/chapter_22_addendum.txt",
       "type": "addendum",
       "title": "ADDENDUM"
     },
@@ -252,7 +252,7 @@
       "chapter_19.txt",
       "chapter_20.txt",
       "chapter_21.txt",
-      "addendum.txt"
+      "chapter22_addendum.txt"
     ],
     "interludes": [
       "interlude_11_12.txt",
